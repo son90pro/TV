@@ -2,7 +2,7 @@ import urllib.request
 import re
 from datetime import datetime, timezone, timedelta
 
-# Danh sách 13 nguồn M3U của anh Sơn
+# Danh sách 14 nguồn M3U của anh Sơn
 SOURCES = [
     {
         "name": "Tivi Vip",
@@ -19,6 +19,10 @@ SOURCES = [
     {
         "name": "Gà Vàng 33",
         "url": "https://raw.githubusercontent.com/son90pro/GaVang-TV/refs/heads/main/gavang33.m3u"
+    },
+    {
+        "name": "Gà Vàng 24h TV",
+        "url": "https://raw.githubusercontent.com/son90pro/Ga-Vang-24TV/refs/heads/main/playlist.m3u"
     },
     {
         "name": "Phá Làng TV",
