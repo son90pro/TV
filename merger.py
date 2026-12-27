@@ -56,6 +56,9 @@ SOURCES = [
         "name": "Giờ Vàng TV",
         "url": "https://raw.githubusercontent.com/son90pro/Gio-VangTV/refs/heads/main/bong_a.m3u"
     },
+        "name": "Người Thỏ TV",
+        "url": "https://raw.githubusercontent.com/son90pro/NguoiThoTV/refs/heads/main/playlists/nguoitho.m3u"
+    },    
     {
         "name": "Ném Biên TV",
         "url": "https://raw.githubusercontent.com/son90pro/NemBien-TV/refs/heads/main/playlist.m3u"
