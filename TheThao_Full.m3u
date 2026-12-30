@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="⏱️ Cập Nhật" tvg-name="Updated 30/12 23:43", Updated 30/12 23:43
+#EXTINF:-1 group-title="⏱️ Cập Nhật" tvg-name="Updated 31/12 05:36", Updated 31/12 05:36
 http://localhost/update
 #EXTINF:-1 group-title="Tivi Vip",TRUYỀN HÌNH - Auto Update GitHub
 http://localhost/update.m3u8
@@ -1493,14 +1493,6 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
 https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #EXTINF:-1 group-title="Tivi Vip" tvg-logo="https://vtvprime.vn/sideLogoBig.png",VTVPrime 188
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Singha Chiangrai United vs Port FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/singha-chiangrai-united-8295" group-title="Bia Ôm TV",18:00 30/12 ⚽ Singha Chiangrai United vs Port FC (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NjQ4MzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmhmMTQwaWNsb2kyemthMmllaWdhbmZnOA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Singha Chiangrai United vs Port FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/singha-chiangrai-united-8295" group-title="Bia Ôm TV",18:00 30/12 ⚽ Singha Chiangrai United vs Port FC (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NjQ4MzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmhmMTQwaWNsb2kyemthMmllaWdhbmZnOA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Buriram United vs BG Pathum United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/buriram-united-6809" group-title="Bia Ôm TV",18:00 30/12 ⚽ Buriram United vs BG Pathum United (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NjQ4MTc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVod3pkNDl5a2JhNnM3NGE0b3owazU0dA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Buriram United vs BG Pathum United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/buriram-united-6809" group-title="Bia Ôm TV",18:00 30/12 ⚽ Buriram United vs BG Pathum United (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NjQ4MTc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVod3pkNDl5a2JhNnM3NGE0b3owazU0dA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Newcastle United vs Nottingham Forest" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/newcastle-united-20" group-title="Bia Ôm TV",02:30 31/12 ⚽ Newcastle United vs Nottingham Forest (BIA LẠC ĐÀ) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MjIwMjU6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmlocDF6NWE1NGVocWU0MDZ2NmFiNHYyNw.flv
 #EXTINF:-1 tvg-id="" tvg-name="Newcastle United vs Nottingham Forest" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/newcastle-united-20" group-title="Bia Ôm TV",02:30 31/12 ⚽ Newcastle United vs Nottingham Forest (BIA LẠC ĐÀ) [hls]
@@ -1529,26 +1521,8 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwMjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm1
 https://cdnflv.xbdbotv.live/live/MTk3MjIwMzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9obnlzbmhqbzV5NnpwbHE2cHRvYWptaA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",03:15 31/12 ⚽ Aston Villa vs Liverpool (Vịt Nướng) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MjIwMzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9obnlzbmhqbzV5NnpwbHE2cHRvYWptaA/index.m3u8
-#EXTINF:-1 tvg-id="e4afa79a91324c" tvg-name="23:00 30/12 Al Faisaly Amman vs Al Salt [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/8t0XF0eM-K8APFB8k.png" group-title="Khán Đài TV",23:00 30/12 Al Faisaly Amman vs Al Salt [BLV X MEN]
-https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
-#EXTINF:-1 tvg-id="875b4fe9b3cb7b" tvg-name="02:30 31/12 Manchester Utd vs Sunderland [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/nwSRlyWg-h2pPXz3k.png" group-title="Khán Đài TV",02:30 31/12 Manchester Utd vs Sunderland [BLV X MEN]
-https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
-#EXTINF:-1 tvg-id="a7f8a523a59e3f" tvg-name="02:30 31/12 Newcastle vs Nottingham [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/rgS2eBYg-2yb2tbAr.png" group-title="Khán Đài TV",02:30 31/12 Newcastle vs Nottingham [BLV IRON MAN]
-https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
-#EXTINF:-1 tvg-id="f0d88a261a230a" tvg-name="02:30 31/12 Fulham vs Arsenal [BLV Giàng A Rùa]" tvg-logo="https://static.flashscore.com/res/image/data/naaAVOzB-ImMEe0UF.png" group-title="Khán Đài TV",02:30 31/12 Fulham vs Arsenal [BLV Giàng A Rùa]
-https://play.saigon8386.live/live_6a72772f3740fd16/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494170" tvg-name="02:30 31/12 Manchester United vs Sunderland [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=5OlZjHW_b-kuZV1CNO9GUFVYcxp6SYpmvO7YL6DlrKPxYLIATWV-FRL5cJsQIEDwC5Bs5-MU9bGlUo8sZIMb2WkN8mXr-5uWIVz2OgkUZqqxZBskKF4ex2j2uhlq7NuHkrsy" group-title="Khán Đài TV",02:30 31/12 Manchester United vs Sunderland [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494170/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494171" tvg-name="02:30 31/12 Newcastle United vs Nottingham Forest [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=L_9dfsGGBINqU_LkdTmau6zTzhKxVgDHjYdFO5ZbTVOjs_Qne4OsNqOKOOrZn2--zu2AwLZ2dErXZhxGh_5oOU28ibXR_Ohn2oJ-OGu1DZ7SSvyBTgYLiFb9EjKTpEsejJyt" group-title="Khán Đài TV",02:30 31/12 Newcastle United vs Nottingham Forest [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494171/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494175" tvg-name="02:30 31/12 Crystal Palace vs Bournemouth [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=FVO-0dF2A_iM9f3MAzNWEnnzC1JIRQS0srjJ2G7bUFje7oLeBqkVVgE-cvgKu3fnJmNSTU8P_s_JHwfnrHl4VRduBlw-84GM0doMHLqyNht64UnQ26dysQVeJEj9OA7fg9zt" group-title="Khán Đài TV",02:30 31/12 Crystal Palace vs Bournemouth [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494175/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494179" tvg-name="02:30 31/12 Coventry City vs Brentford [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=86ynyeVisxSEXxtFGJnehhqyObVgYwFtGUqWnlWHloHh52tZMBMLwCWKTlnzGL7QPqXz4uac2ybZsN4ksWeI69YRwz2e7LmtklYO--qSiOqBEQcGZzhJkygFvRefivCFEoYj" group-title="Khán Đài TV",02:30 31/12 Coventry City vs Brentford [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494179/index.m3u8
 #EXTINF:-1 tvg-id="640823cf6d1bcf" tvg-name="03:15 31/12 Aston Villa vs Liverpool [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/QsnteKXg-jwz95gs0.png" group-title="Khán Đài TV",03:15 31/12 Aston Villa vs Liverpool [BLV BLACK PANTHER ]
 https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494176" tvg-name="03:15 31/12 Ipswich Town vs Chelsea [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=cIW22QiOJd6RbiecGu3snrNZ6jEzJGorDpWZsyhxc2G3TvnakW37YsWsmTwAMhgx45p4XBh9NQjHVjIwaxKZU9y-78B1J4mCnbYAFF7l3oO624CUOJpTakhq0-5D9KUMmWAv" group-title="Khán Đài TV",03:15 31/12 Ipswich Town vs Chelsea [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494176/index.m3u8
 #EXTINF:-1 tvg-id="7e545acc326fb4" tvg-name="15:00 31/12 Central Coast Mariners vs Melbourne City [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/fiS2QlWg-WloyQSJM.png" group-title="Khán Đài TV",15:00 31/12 Central Coast Mariners vs Melbourne City [BLV Wanda]
 https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
 #EXTINF:-1 tvg-id="1796ade603962a" tvg-name="18:00 31/12 Felgueiras vs Estrela [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/xGblpBh5-vk3KAD9k.png" group-title="Khán Đài TV",18:00 31/12 Felgueiras vs Estrela [BLV Wanda]
@@ -1559,130 +1533,34 @@ https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
 https://nembientv.com/live/a1bc34cf34877b/index.m3u8
 #EXTINF:-1 tvg-id="a16d742260db6c" tvg-name="22:10 31/12 Al Kholood vs Al Hazem [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/vT3vzkzB-4hpwfka3.png" group-title="Khán Đài TV",22:10 31/12 Al Kholood vs Al Hazem [BLV BLACK PANTHER ]
 https://nembientv.com/live/a16d742260db6c/index.m3u8
-#EXTINF:-1 tvg-id="12a9865de8ba17" tvg-name="23:30 30/12 Stal Nysa vs Lublin [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/Yo1QfBAr-nRbQGeqg.png" group-title="Khán Đài TV",23:30 30/12 Stal Nysa vs Lublin [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
-#EXTINF:-1 tvg-id="e1717c7c8c4139" tvg-name="02:00 31/12 Perugia vs Monza [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/rJmXQuwS-AypQcuRK.png" group-title="Khán Đài TV",02:00 31/12 Perugia vs Monza [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+#EXTINF:-1 tvg-id="d7b39c09016392" tvg-name="00:00 01/01 Al Ittihad vs Al Taawon [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/UmlxT0ZA-xdB0SprH.png" group-title="Khán Đài TV",00:00 01/01 Al Ittihad vs Al Taawon [BLV X MEN]
+https://nembientv.com/live/d7b39c09016392/index.m3u8
+#EXTINF:-1 tvg-id="97a77ad8fb7f36" tvg-name="11:45 01/01 Kashima Antlers vs Gamba Osaka [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/KzRTl7Ea-4SARfF5k.png" group-title="Khán Đài TV",11:45 01/01 Kashima Antlers vs Gamba Osaka [BLV BLACK PANTHER ]
+https://nembientv.com/live/97a77ad8fb7f36/index.m3u8
+#EXTINF:-1 tvg-id="98e399ba0a721a" tvg-name="19:30 01/01 Millwall vs Wolverhampton [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/C8aMqcXg-prpZfVqU.png" group-title="Khán Đài TV",19:30 01/01 Millwall vs Wolverhampton [BLV IRON MAN]
+https://nembientv.com/live/98e399ba0a721a/index.m3u8
+#EXTINF:-1 tvg-id="ca8afa2cda1c97" tvg-name="21:00 01/01 Neom SC vs Al Ahli SC [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/WfvCASyS-hjWUhSZq.png" group-title="Khán Đài TV",21:00 01/01 Neom SC vs Al Ahli SC [BLV Wanda]
+https://nembientv.com/live/ca8afa2cda1c97/index.m3u8
+#EXTINF:-1 tvg-id="4b752eb9d8bdde" tvg-name="22:00 01/01 Southampton vs Cardiff [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/fmA9gnyB-raLYxovi.png" group-title="Khán Đài TV",22:00 01/01 Southampton vs Cardiff [BLV IRON MAN]
+https://nembientv.com/live/4b752eb9d8bdde/index.m3u8
+#EXTINF:-1 tvg-id="f94ed3ece45a7a" tvg-name="22:00 01/01 Bristol City vs West Ham [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/MkAAqpGG-OdaWmcNh.png" group-title="Khán Đài TV",22:00 01/01 Bristol City vs West Ham [BLV BLACK PANTHER ]
+https://nembientv.com/live/f94ed3ece45a7a/index.m3u8
+#EXTINF:-1 tvg-id="63625d2a0078bd" tvg-name="23:30 01/01 Al Nassr vs Al Hilal [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/GfvgLjwS-dr3R7wGl.png" group-title="Khán Đài TV",23:30 01/01 Al Nassr vs Al Hilal [BLV X MEN]
+https://nembientv.com/live/63625d2a0078bd/index.m3u8
 #EXTINF:-1 tvg-id="717fadf0498671" tvg-name="06:00 31/12 Minnesota W vs Salt Lake W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/pnnq5Nh5-GAIMcwYc.png" group-title="Khán Đài TV",06:00 31/12 Minnesota W vs Salt Lake W [BLV The Hulk]
 https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
 #EXTINF:-1 tvg-id="aad82606b91f5e" tvg-name="17:00 31/12 Hyundai E&C Hillstate W vs Expressway Co W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png" group-title="Khán Đài TV",17:00 31/12 Hyundai E&C Hillstate W vs Expressway Co W [BLV The Hulk]
 https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
+#EXTINF:-1 tvg-id="c27ac7ce42f4d0" tvg-name="12:00 01/01 KAL Jumbos vs Samsung Blue Fangs [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/xY6qEOyS-t0SNv417.png" group-title="Khán Đài TV",12:00 01/01 KAL Jumbos vs Samsung Blue Fangs [BLV Wanda]
+https://nembientv.com/live/c27ac7ce42f4d0/index.m3u8
+#EXTINF:-1 tvg-id="66e93235ea6b66" tvg-name="14:00 01/01 GS Caltex W vs SOOP SOOPers W [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png" group-title="Khán Đài TV",14:00 01/01 GS Caltex W vs SOOP SOOPers W [BLV X MEN]
+https://nembientv.com/live/66e93235ea6b66/index.m3u8
+#EXTINF:-1 tvg-id="6801db9c987f8f" tvg-name="23:30 01/01 Bielsko-Biala Nữ vs Opole Nữ [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/QcaFeWVg-QRdf5XfI.png" group-title="Khán Đài TV",23:30 01/01 Bielsko-Biala Nữ vs Opole Nữ [BLV Wanda]
+https://nembientv.com/live/6801db9c987f8f/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602126" tvg-name="07:30 31/12 Toronto Raptors vs Washington Wizards [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=Y75ogq-J7CD73dgubVL9HxX-BImUCbst0MVUb7t9oClaDOOdlL29VOGInGouwaco-FdTim5prIR_D_lqEhvOlEP-RJegNlIuCKbccnaYnm3iz9nrcIqZseNSpZ61bHm9p8eD" group-title="Khán Đài TV",07:30 31/12 Toronto Raptors vs Washington Wizards [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602126/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602127" tvg-name="08:00 31/12 Chicago Bulls vs Boston Celtics [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=i2cZ8cxD_2-SoaCHRmVOcRwz6LNXawBPf18dQdpnJmubTH1n1nJXvK3HOvuM_doyOD0DpKcMvurqqH-z5TUaxi4fZClcl2RMDqWG1X6EEzFXbG9M6tb1-tGHgHqS3tXv24tx" group-title="Khán Đài TV",08:00 31/12 Chicago Bulls vs Boston Celtics [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602127/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png" group-title="Gà Vàng 33",21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (Gà Ô Long) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png" group-title="Gà Vàng 33",21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (Gà Ô Long) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/432017.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png" group-title="Gà Vàng 33",22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (Gà Siêu Ngố) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/301238.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png" group-title="Gà Vàng 33",22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (Gà Siêu Ngố) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/301238.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d73fc6a782904bb6819be4e0e86e8a55.png" group-title="Gà Vàng 33",23:00 30/12 ⚽ Al-Faisaly Amman vs Al-Salt (Gà Siêu Quậy) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d73fc6a782904bb6819be4e0e86e8a55.png" group-title="Gà Vàng 33",23:00 30/12 ⚽ Al-Faisaly Amman vs Al-Salt (Gà Siêu Quậy) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/931452.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/27e1bfe40810453c59c7cd66fffd2418.png" group-title="Gà Vàng 33",23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (Gà Siêu Tốc) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/27e1bfe40810453c59c7cd66fffd2418.png" group-title="Gà Vàng 33",23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (Gà Siêu Tốc) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/307240.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6f91701f884b7dca335d35a1700988ba.png" group-title="Gà Vàng 33",23:00 30/12 ⚽ Newroz SC(IRQ) vs Erbil SC (Gà Siêu Tồ) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6f91701f884b7dca335d35a1700988ba.png" group-title="Gà Vàng 33",23:00 30/12 ⚽ Newroz SC(IRQ) vs Erbil SC (Gà Siêu Tồ) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/796315.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d632de160f51426f9734594901c1d021.png" group-title="Gà Vàng 33",01:00 31/12 ⚽ SL Benfica B vs Sporting CP B (Gà Siêu Đô) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/795819.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d632de160f51426f9734594901c1d021.png" group-title="Gà Vàng 33",01:00 31/12 ⚽ SL Benfica B vs Sporting CP B (Gà Siêu Đô) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/795819.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png" group-title="Gà Vàng 33",01:00 31/12 ⚽ Feirense vs CD Tondela (Gà Siêu Tồ) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/796315.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png" group-title="Gà Vàng 33",01:00 31/12 ⚽ Feirense vs CD Tondela (Gà Siêu Tồ) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/796315.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Crystal Palace vs Bournemouth AFC (Gà Siêu Quậy) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Crystal Palace vs Bournemouth AFC (Gà Siêu Quậy) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/931452.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Fulham vs Arsenal (Gà Siêu Péo) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Fulham vs Arsenal (Gà Siêu Péo) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/303098.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Manchester United vs Sunderland (Gà Siêu Phệ + Gà Siêu Ngố) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/097815.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Manchester United vs Sunderland (Gà Siêu Phệ + Gà Siêu Ngố) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/097815.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7d4b8f9a64624fa5bc64080b6f137780.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Newcastle United vs Nottingham Forest (Gà Ô Long) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/432017.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7d4b8f9a64624fa5bc64080b6f137780.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Newcastle United vs Nottingham Forest (Gà Ô Long) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/432017.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Coventry City vs Brentford (Gà Siêu Son) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/306290.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="Gà Vàng 33",02:30 31/12 ⚽ Coventry City vs Brentford (Gà Siêu Son) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/306290.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/39a72341d47b12221f9f959e52725d63.png" group-title="Gà Vàng 33",02:45 31/12 ⚽ Dundee United vs Celtic FC (Gà Siêu Kiêu) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/741294.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/39a72341d47b12221f9f959e52725d63.png" group-title="Gà Vàng 33",02:45 31/12 ⚽ Dundee United vs Celtic FC (Gà Siêu Kiêu) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/741294.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="Gà Vàng 33",02:45 31/12 ⚽ Rangers F.C. vs Dundee F.C. (Gà Siêu Tốc) [hls]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="Gà Vàng 33",02:45 31/12 ⚽ Rangers F.C. vs Dundee F.C. (Gà Siêu Tốc) [flv]
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live2.zktsva.app/live/307240.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png" group-title="Gà Vàng 33",03:15 31/12 ⚽ Aston Villa vs Liverpool (Gà Siêu Quỷ) [hls]
 #EXTVLCOPT:http-referrer=https://gavang33.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -1971,70 +1849,28 @@ https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavang33.live&User-Age
 #EXTVLCOPT:http-referrer=https://gavang33.live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://live2.zktsva.app/live/931452.flv|Referer=https://gavang33.live&User-Agent=Mozilla/5.0
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small" group-title="Phá Làng TV" , 🔴 19:15 30/12 ⚽ 🔥 Kuching City FC vs Penang (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/031e5550a15849289cad84e201c54ae8/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small" group-title="Phá Làng TV" , 🔴 19:15 30/12 ⚽ 🔥 Kuching City FC vs Penang (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/031e5550a15849289cad84e201c54ae8/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphoevor8k0/image/small" group-title="Phá Làng TV" , 🔴 19:55 30/12 ⚽ 🔥 Shabab Al Ahli vs Ittihad Kalba FC (BLV LÝ LÈO) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/80a85429e86d4c54807f019bd645b382/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphoevor8k0/image/small" group-title="Phá Làng TV" , 🔴 19:55 30/12 ⚽ 🔥 Shabab Al Ahli vs Ittihad Kalba FC (BLV LÝ LÈO) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/80a85429e86d4c54807f019bd645b382/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small" group-title="Phá Làng TV" , 21:40 30/12 ⚽ 🔥 Al-Adalah vs Al Zulfi (BLV LÝ LẠNH LÙNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small" group-title="Phá Làng TV" , 21:40 30/12 ⚽ 🔥 Al-Adalah vs Al Zulfi (BLV LÝ LẠNH LÙNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzperyk0/image/small" group-title="Phá Làng TV" , 22:45 30/12 ⚽ 🔥 Al Jazira vs Baniyas Club (BLV LÝ LÈO) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/1541668358b4429cb7132c5e01279245/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzperyk0/image/small" group-title="Phá Làng TV" , 22:45 30/12 ⚽ 🔥 Al Jazira vs Baniyas Club (BLV LÝ LÈO) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/1541668358b4429cb7132c5e01279245/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hl4lprz84/image/small" group-title="Phá Làng TV" , 23:00 30/12 ⚽ 🔥 Al-Faisaly Amman vs Al-Salt (BLV LÃM LÀNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/348938c0fa8f4effa7d81e59408c3372/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hl4lprz84/image/small" group-title="Phá Làng TV" , 23:00 30/12 ⚽ 🔥 Al-Faisaly Amman vs Al-Salt (BLV LÃM LÀNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/348938c0fa8f4effa7d81e59408c3372/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Newcastle vs Nott'm Forest (BLV LÝ LÚC LẮC) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/33ff19466b5a4fba8a6e87c9f3bbff04/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Newcastle vs Nott'm Forest (BLV LÝ LÚC LẮC) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/33ff19466b5a4fba8a6e87c9f3bbff04/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Fulham vs Arsenal (BLV LÃM LÀNG) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Phá Làng TV" , 🔴 02:30 31/12 ⚽ 🔥 Fulham vs Arsenal (BLV LÃM LÀNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/b96768913aad4c458a2b8daead3608c9/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Fulham vs Arsenal (BLV LÃM LÀNG) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Phá Làng TV" , 🔴 02:30 31/12 ⚽ 🔥 Fulham vs Arsenal (BLV LÃM LÀNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/b96768913aad4c458a2b8daead3608c9/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Crystal Palace vs AFC Bournemouth (BLV LÝ LẠNH LÙNG) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/d5724c6a8fb048edba6f5fb8db39a46c/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Crystal Palace vs AFC Bournemouth (BLV LÝ LẠNH LÙNG) (HD2) [geo]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/d5724c6a8fb048edba6f5fb8db39a46c/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Man Utd vs Sunderland (BLV LÝ LA LÀNG) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Phá Làng TV" , 🔴 02:30 31/12 ⚽ 🔥 Manchester United vs Sunderland (BLV LÝ LA LÀNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/9d89ae587c9f479bb86908c468a1face/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Phá Làng TV" , 02:30 31/12 ⚽ 🔥 Man Utd vs Sunderland (BLV LÝ LA LÀNG) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Phá Làng TV" , 🔴 02:30 31/12 ⚽ 🔥 Manchester United vs Sunderland (BLV LÝ LA LÀNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/9d89ae587c9f479bb86908c468a1face/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Phá Làng TV" , 03:15 31/12 ⚽ 🔥 Ipswich vs Chelsea (BLV LÝ LÈO) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Phá Làng TV" , 🔴 03:15 31/12 ⚽ 🔥 Ipswich vs Chelsea (BLV LÝ LẠNH LÙNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/693ac077eb4b40369891770e13bfebec/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Phá Làng TV" , 03:15 31/12 ⚽ 🔥 Ipswich vs Chelsea (BLV LÝ LÈO) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Phá Làng TV" , 🔴 03:15 31/12 ⚽ 🔥 Ipswich vs Chelsea (BLV LÝ LẠNH LÙNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/693ac077eb4b40369891770e13bfebec/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Phá Làng TV" , 03:15 31/12 ⚽ 🔥 Aston Villa vs Liverpool (BLV LÝ LIỀU LĨNH) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Phá Làng TV" , 🔴 03:15 31/12 ⚽ 🔥 Aston Villa vs Liverpool (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/c6dad25a0ece4a059d042fa4a38b1b73/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Phá Làng TV" , 03:15 31/12 ⚽ 🔥 Aston Villa vs Liverpool (BLV LÝ LIỀU LĨNH) (HD2) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Phá Làng TV" , 🔴 03:15 31/12 ⚽ 🔥 Aston Villa vs Liverpool (BLV LÝ LIỀU LĨNH) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/c6dad25a0ece4a059d042fa4a38b1b73/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h7vvzq0j6/image/small" group-title="Phá Làng TV" , 15:00 31/12 ⚽ 🔥 Central Coast Mariners vs Melbourne City (BLV LÝ LẠNH LÙNG) [geo]
@@ -2073,107 +1909,138 @@ https://pull.digitalcdn.net/live/772a78e4fb3f4fafbd4b506b97d25b24/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1hjj8kmojx/image/small" group-title="Phá Làng TV" , 22:10 31/12 ⚽ 🔥 Al Kholood vs Al Hazem (BLV LÝ LONG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/772a78e4fb3f4fafbd4b506b97d25b24/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4zx1r6od/image/small" group-title="Phá Làng TV" , 23:00 31/12 ⚽ 🔥 Naft Missan vs Karbalaa (BLV LÝ LÚC LẮC) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small" group-title="Phá Làng TV" , 00:00 01/01 ⚽ 🔥 Al Ittihad(KSA) vs Al Taawoun (BLV LÝ LẠNH LÙNG) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/d598840683c74e409fbd41e985d9e0c4/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4zx1r6od/image/small" group-title="Phá Làng TV" , 23:00 31/12 ⚽ 🔥 Naft Missan vs Karbalaa (BLV LÝ LÚC LẮC) (HD2) [geo]
+https://pull.digitalcdn.net/live/90280e6e04a946e0a29bc07d33e7702c/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small" group-title="Phá Làng TV" , 00:00 01/01 ⚽ 🔥 Al Ittihad(KSA) vs Al Taawoun (BLV LÝ LẠNH LÙNG) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull1.digitalcdn.net/live/d598840683c74e409fbd41e985d9e0c4/index.m3u8
+https://pull1.digitalcdn.net/live/90280e6e04a946e0a29bc07d33e7702c/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whzg57ryox/image/small" group-title="Phá Làng TV" , 16:00 01/01 ⚽ 🔥 Mahar United vs Yangon United (BLV LÝ LẦY LỘI) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/7c02575c3e1744558a46208aa3c05895/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/ednm9whzg57ryox/image/small" group-title="Phá Làng TV" , 16:00 01/01 ⚽ 🔥 Mahar United vs Yangon United (BLV LÝ LẦY LỘI) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/7c02575c3e1744558a46208aa3c05895/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhk8lqwzv/image/small" group-title="Phá Làng TV" , 19:30 01/01 ⚽ 🔥 Millwall vs Wolverhampton (BLV LÝ LA LÀNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/71118513bc614b26b76ebb29da4dae39/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhk8lqwzv/image/small" group-title="Phá Làng TV" , 19:30 01/01 ⚽ 🔥 Millwall vs Wolverhampton (BLV LÝ LA LÀNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/71118513bc614b26b76ebb29da4dae39/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoopzqo9j/image/small" group-title="Phá Làng TV" , 19:50 01/01 ⚽ 🔥 Abha vs Al Fateh (BLV LÝ LONG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/a9ef34db0f0949869222b4e571dcd69d/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoopzqo9j/image/small" group-title="Phá Làng TV" , 19:50 01/01 ⚽ 🔥 Abha vs Al Fateh (BLV LÝ LONG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/a9ef34db0f0949869222b4e571dcd69d/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jh1ld0qwzv/image/small" group-title="Phá Làng TV" , 21:00 01/01 ⚽ 🔥 Neom SC vs Al Ahli (BLV LÝ LÈO) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/11cb684a352644cca9b99cae6654cab6/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jh1ld0qwzv/image/small" group-title="Phá Làng TV" , 21:00 01/01 ⚽ 🔥 Neom SC vs Al Ahli (BLV LÝ LÈO) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/11cb684a352644cca9b99cae6654cab6/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whlperyox/image/small" group-title="Phá Làng TV" , 22:00 01/01 ⚽ 🔥 Southampton vs Cardiff City (BLV LÝ LIỀU LĨNH) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/d94061a15f194c2e87a099375dd01ac0/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whlperyox/image/small" group-title="Phá Làng TV" , 22:00 01/01 ⚽ 🔥 Southampton vs Cardiff City (BLV LÝ LIỀU LĨNH) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/d94061a15f194c2e87a099375dd01ac0/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhgkxqvy9/image/small" group-title="Phá Làng TV" , 22:00 01/01 ⚽ 🔥 Wycombe Wanderers vs Leicester (BLV LÝ LẠNH LÙNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/8388900e84574215bd7bb1eb6aaf1836/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kn54qllhgkxqvy9/image/small" group-title="Phá Làng TV" , 22:00 01/01 ⚽ 🔥 Wycombe Wanderers vs Leicester (BLV LÝ LẠNH LÙNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/8388900e84574215bd7bb1eb6aaf1836/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhzyoqg8n/image/small" group-title="Phá Làng TV" , 22:00 01/01 ⚽ 🔥 Bristol City vs West Ham (BLV LÃM LÀNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/1a85cf729615435890a8a40ee8219c7a/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhzyoqg8n/image/small" group-title="Phá Làng TV" , 22:00 01/01 ⚽ 🔥 Bristol City vs West Ham (BLV LÃM LÀNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/1a85cf729615435890a8a40ee8219c7a/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small" group-title="Phá Làng TV" , 23:30 01/01 ⚽ 🔥 Al Nassr vs Al Hilal (BLV LÝ LA LÀNG) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/ea3e6b2e7ed84f368108b9884e54f629/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small" group-title="Phá Làng TV" , 23:30 01/01 ⚽ 🔥 Al Nassr vs Al Hilal (BLV LÝ LA LÀNG) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/ea3e6b2e7ed84f368108b9884e54f629/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png" group-title="Phá Làng TV" , 17:00 31/12 🏐 🔥 Hyundai E&C Hillstate Women vs Expressway Co Women (BLV LÝ LIỀU LĨNH) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/3101173513d04297b7fe6767d8e18204/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png" group-title="Phá Làng TV" , 17:00 31/12 🏐 🔥 Hyundai E&C Hillstate Women vs Expressway Co Women (BLV LÝ LIỀU LĨNH) (HD2) [geo]
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull1.digitalcdn.net/live/3101173513d04297b7fe6767d8e18204/index.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="Chuối Chiên TV" , 🟢 20:30 30/12 ⚽ Naft vs Al Zawra'a (Chuối Nhỏ) [HD1] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="Chuối Chiên TV" , 🟢 20:30 30/12 ⚽ Naft vs Al Zawra'a (Chuối Nhỏ) [HD2] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="Chuối Chiên TV" , 🟢 20:30 30/12 ⚽ Naft vs Al Zawra'a (Chuối Nhỏ) [FHD] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Chuối Chiên TV" , 🟢 21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (Chuối Lửa) [HD1] [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png" group-title="Phá Làng TV" , 14:00 01/01 🏐 🔥 GS Caltex W vs SOOP SOOPers W (BLV LÝ LIỀU LĨNH) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/c771359c8798422bbf80a380d4630dbf/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png" group-title="Phá Làng TV" , 14:00 01/01 🏐 🔥 GS Caltex W vs SOOP SOOPers W (BLV LÝ LIỀU LĨNH) (HD2) [geo]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull1.digitalcdn.net/live/c771359c8798422bbf80a380d4630dbf/index.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Chuối Chiên TV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (Chuối Lửa) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Chuối Chiên TV" , 🟢 21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (Chuối Lửa) [HD2] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Chuối Chiên TV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (Chuối Lửa) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Chuối Chiên TV" , 🟢 21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (Chuối Lửa) [FHD] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Chuối Chiên TV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (Chuối Lửa) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Chuối Chiên TV" , 🟢 22:45 30/12 ⚽ Al-Jazira vs Baniyas SC (Chuối Chao) [HD1] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Chuối Chiên TV" , 🟢 22:45 30/12 ⚽ Al-Jazira vs Baniyas SC (Chuối Chao) [HD2] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Chuối Chiên TV" , 🟢 22:45 30/12 ⚽ Al-Jazira vs Baniyas SC (Chuối Chao) [FHD] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Chuối Chiên TV" , 🟡 23:00 30/12 ⚽ Al Faisaly vs Al Salt (Chuối Lá) [HD1] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Chuối Chiên TV" , 🟢 03:15 31/12 ⚽ Ipswich vs Chelsea (Chuối Lá) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Chuối Chiên TV" , 🟡 23:00 30/12 ⚽ Al Faisaly vs Al Salt (Chuối Lá) [HD2] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Chuối Chiên TV" , 🟢 03:15 31/12 ⚽ Ipswich vs Chelsea (Chuối Lá) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Chuối Chiên TV" , 🟡 23:00 30/12 ⚽ Al Faisaly vs Al Salt (Chuối Lá) [FHD] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Chuối Chiên TV" , 🟢 03:15 31/12 ⚽ Ipswich vs Chelsea (Chuối Lá) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Chuối Chiên TV" , 🟡 01:00 31/12 ⚽ Benfica B vs Sporting CP B (Chuối Kem) [HD1] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="Chuối Chiên TV" , 🟡 12:50 31/12 ⚽ Central Coast Mariners W vs Melbourne City W (Chuối Chao) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Chuối Chiên TV" , 🟡 01:00 31/12 ⚽ Benfica B vs Sporting CP B (Chuối Kem) [HD2] [hls]
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="Chuối Chiên TV" , 🟡 12:50 31/12 ⚽ Central Coast Mariners W vs Melbourne City W (Chuối Chao) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Chuối Chiên TV" , 🟡 01:00 31/12 ⚽ Benfica B vs Sporting CP B (Chuối Kem) [FHD] [hls]
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="Chuối Chiên TV" , 🟡 12:50 31/12 ⚽ Central Coast Mariners W vs Melbourne City W (Chuối Chao) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="Chuối Chiên TV" , 🟡 02:30 31/12 ⚽ Newcastle vs Nottingham Forest (Chuối Tây) [HD1] [hls]
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="Chuối Chiên TV" , 🟡 15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (Chuối Tây) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="Chuối Chiên TV" , 🟡 02:30 31/12 ⚽ Newcastle vs Nottingham Forest (Chuối Tây) [HD2] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="Chuối Chiên TV" , 🟡 15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (Chuối Tây) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="Chuối Chiên TV" , 🟡 02:30 31/12 ⚽ Newcastle vs Nottingham Forest (Chuối Tây) [FHD] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="Chuối Chiên TV" , 🟡 15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (Chuối Tây) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8TV" , 🟢 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/chiang-port-thait1/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8TV" , 🟢 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/chiang-port-thait1.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8TV" , 🟢 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [hls]
-https://hls.lauthaitv.cc/live/buri-pathum-thait1/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8TV" , 🟢 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [flv]
-https://flv.lauthaitv.cc/live/buri-pathum-thait1.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b984cf0d-bf64-41c6-8464-bb923f00b13f" group-title="S8TV" , 19:15 30/12 ⚽ Kuching City FC vs Penang FC (NGƯỜI KHỈ) [hls]
-https://hls.lauthaitv.cc/live/kuching-penang-massup/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b984cf0d-bf64-41c6-8464-bb923f00b13f" group-title="S8TV" , 19:15 30/12 ⚽ Kuching City FC vs Penang FC (NGƯỜI KHỈ) [flv]
-https://flv.lauthaitv.cc/live/kuching-penang-massup.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6632daa0-788b-4421-ae5d-ab64247f5073" group-title="S8TV" , 19:55 30/12 ⚽ Shabab Al Ahli vs Ittihad Kalba FC (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/shabab-itti-uaepro/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6632daa0-788b-4421-ae5d-ab64247f5073" group-title="S8TV" , 19:55 30/12 ⚽ Shabab Al Ahli vs Ittihad Kalba FC (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/shabab-itti-uaepro.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/396940ff-72d9-4bc6-820b-0e7f97fab229" group-title="S8TV" , 20:30 30/12 ⚽ Al-Naft SC vs Al Zawraa (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/naft-zawraa-irq/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/396940ff-72d9-4bc6-820b-0e7f97fab229" group-title="S8TV" , 20:30 30/12 ⚽ Al-Naft SC vs Al Zawraa (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/naft-zawraa-irq.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5d41154f-edbf-4910-b510-59c3901038e8" group-title="S8TV" , 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/jazira-bani-uaepro/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5d41154f-edbf-4910-b510-59c3901038e8" group-title="S8TV" , 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/jazira-bani-uaepro.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c6143e71-f54a-4fdd-b6a9-f3644106c9d0" group-title="S8TV" , 23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/quwa-jolan-irq/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c6143e71-f54a-4fdd-b6a9-f3644106c9d0" group-title="S8TV" , 23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/quwa-jolan-irq.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cc8e66dc-11ed-4b16-8d46-e72247cc524c" group-title="S8TV" , 23:00 30/12 ⚽ Wydad Temara vs Raja Club Athletic (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/wydad-raja-botalo/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cc8e66dc-11ed-4b16-8d46-e72247cc524c" group-title="S8TV" , 23:00 30/12 ⚽ Wydad Temara vs Raja Club Athletic (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/wydad-raja-botalo.flv
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8TV" , 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142827_59e374b9.png" group-title="Chuối Chiên TV" , 🟡 18:15 31/12 ⚽ Al Karkh vs Zakho (Chuối Kem) [HD1] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142827_59e374b9.png" group-title="Chuối Chiên TV" , 🟡 18:15 31/12 ⚽ Al Karkh vs Zakho (Chuối Kem) [HD2] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142827_59e374b9.png" group-title="Chuối Chiên TV" , 🟡 18:15 31/12 ⚽ Al Karkh vs Zakho (Chuối Kem) [FHD] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="Chuối Chiên TV" , 🟡 20:00 31/12 ⚽ Pyramids FC vs National Bank of Egypt (Chuối Nhỏ) [HD1] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="Chuối Chiên TV" , 🟡 20:00 31/12 ⚽ Pyramids FC vs National Bank of Egypt (Chuối Nhỏ) [HD2] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="Chuối Chiên TV" , 🟡 20:00 31/12 ⚽ Pyramids FC vs National Bank of Egypt (Chuối Nhỏ) [FHD] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_180554_d44d3adc.png" group-title="Chuối Chiên TV" , 🟡 01:00 01/01 🏀 Charlotte Hornets vs San Antonio Spurs (Chuối Minh) [HD1] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_180554_d44d3adc.png" group-title="Chuối Chiên TV" , 🟡 01:00 01/01 🏀 Charlotte Hornets vs San Antonio Spurs (Chuối Minh) [HD2] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoiminh/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_180554_d44d3adc.png" group-title="Chuối Chiên TV" , 🟡 01:00 01/01 🏀 Charlotte Hornets vs San Antonio Spurs (Chuối Minh) [FHD] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8TV" , 🟢 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/feire-tondela-ligapor2/index.m3u8
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8TV" , 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8TV" , 🟢 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/feire-tondela-ligapor2.flv
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ef4acf46-78e4-45ad-aaf6-746547441c62" group-title="S8TV" , 02:30 31/12 ⚽ Coventry City vs Brentford (NGƯỜI NẶN) [hls]
 https://hls.lauthaitv.cc/live/cov-bre-prem/index.m3u8
@@ -2223,20 +2090,6 @@ https://livecdn321.cdnfastter.xyz/live/live_9f71176d0e/index.m3u8?token=3MXeEPMR
 https://khogalive.b-cdn.net/bcdn_token=Qlu9bUGHx8fS14O2mr32Bm0jndtWCKPpUlzAQ5DYecI&expires=1855577611&token_path=%2F/livehub2/index.m3u8
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/102_manchester-united.jpg" group-title="Xôi chè TV",21:00 25/10 ⚽ Manchester Utd vs Bournemouth (BLV Khô Cay) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/378_chiangrai-united.jpg" group-title="Xôi chè TV",18:00 30/12 ⚽ Chiangrai Utd vs Port MTI FC (BLV Khô Cá) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7565_buriram-united.jpg" group-title="Xôi chè TV",18:00 30/12 ⚽ Buriram vs Pathum United (BLV Tam Mao) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/399_brisbane-roar-fc.jpg" group-title="Xôi chè TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (BLV Khô Cay) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/5306_kuching-city.jpg" group-title="Xôi chè TV",19:15 30/12 ⚽ Kuching City FC vs Penang (BLV Khô Cóc) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6336_damac.jpg" group-title="Xôi chè TV",19:40 30/12 ⚽ Damac vs Al Jabalain (Khầy Lương Khô) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/393_al-wahda.jpg" group-title="Xôi chè TV",19:55 30/12 ⚽ Al Wahda vs Hatta (BLV Khô Cay) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7826_al-jazira.jpg" group-title="Xôi chè TV",22:45 30/12 ⚽ Al Jazira vs Bani Yas (BLV Khô Cá) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/3094_coventry-city.jpg" group-title="Xôi chè TV",02:30 31/12 ⚽ Coventry vs Brentford (BLV Khô Bún) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/3429_crystal-palace.jpg" group-title="Xôi chè TV",02:30 31/12 ⚽ Crystal Palace vs Bournemouth (BLV Tam Mao) [FHD]
@@ -2253,14 +2106,28 @@ https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7
 https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/1050_central-coast-mariners.jpg" group-title="Xôi chè TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (BLV Tam Mao) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/2761_pyramids.jpg" group-title="Xôi chè TV",20:00 31/12 ⚽ Pyramids vs National Bank Egypt (Khầy Lương Khô) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/5973_felgueiras-1932.jpg" group-title="Xôi chè TV",18:00 31/12 ⚽ Felgueiras vs Estrela (BLV Khô Cá) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/2761_pyramids.jpg" group-title="Xôi chè TV",20:00 31/12 ⚽ Pyramids vs National Bank Egypt (BLV Khô Mật) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/2760_zamalek.jpg" group-title="Xôi chè TV",20:00 31/12 ⚽ Zamalek vs Enppi (BLV Khô Cay) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/18893_al-kholood.jpg" group-title="Xôi chè TV",22:10 31/12 ⚽ Al Kholood vs Al Hazem (BLV Khô Bún) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/6328_al-ittihad.jpg" group-title="Xôi chè TV",00:00 01/01 ⚽ Al Ittihad vs Al Taawon (BLV Khô Cá) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7826_al-jazira.jpg" group-title="Xôi chè TV",22:45 30/12 ⚽ Al Jazira vs Bani Yas (BLV Khô Cá) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/393_al-wahda.jpg" group-title="Xôi chè TV",19:55 30/12 ⚽ Al Wahda vs Hatta (BLV Khô Cay) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/5306_kuching-city.jpg" group-title="Xôi chè TV",19:15 30/12 ⚽ Kuching City FC vs Penang (BLV Khô Cóc) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/378_chiangrai-united.jpg" group-title="Xôi chè TV",18:00 30/12 ⚽ Chiangrai Utd vs Port MTI FC (BLV Khô Cá) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7565_buriram-united.jpg" group-title="Xôi chè TV",18:00 30/12 ⚽ Buriram vs Pathum United (BLV Tam Mao) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/399_brisbane-roar-fc.jpg" group-title="Xôi chè TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (BLV Khô Cay) [FHD]
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/147_benfica.jpg" group-title="Xôi chè TV",03:45 30/12 ⚽ Benfica vs Sporting CP (BLV Khô Cay) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/3072_southampton.jpg" group-title="Xôi chè TV",03:15 30/12 ⚽ Southampton vs West Ham (BLV Tam Mao) [FHD]
@@ -2362,20 +2229,6 @@ https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/10757_lamphun-warriors.jpg" group-title="Xôi chè TV",19:00 24/12 ⚽ Lamphun Warrior vs Ratchaburi (BLV Tam Mao) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4716_borneo.jpg" group-title="Xôi chè TV",15:30 24/12 ⚽ Borneo vs Arema FC (BLV Tam Mao) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/82_olympiakos-piraeus.jpg" group-title="Xôi chè TV",01:00 24/12 ⚽ Olympiacos Piraeus vs AEK Athens (BLV Khô Cay) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/2760_zamalek.jpg" group-title="Xôi chè TV",01:00 24/12 ⚽ Zamalek vs El Gaish (BLV Tam Mao) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/192_galatasaray.jpg" group-title="Xôi chè TV",00:30 24/12 ⚽ Galatasaray vs Musspor (BLV Khô Cá) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7833_ajman.jpg" group-title="Xôi chè TV",22:35 23/12 ⚽ Ajman vs Al Wasl (BLV Khô Cá) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7705_fatih-karagumruk.jpg" group-title="Xôi chè TV",21:00 23/12 ⚽ Karagumruk vs Rizespor (BLV Khô Mật) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/386_johor-darul-tazim.jpg" group-title="Xôi chè TV",19:15 23/12 ⚽ Johor DT vs Selangor (BLV Khô Cay) [FHD]
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4715_persib-bandung.jpg" group-title="Xôi chè TV",19:00 23/12 ⚽ Persib Bandung vs FC Bhayangkara (BLV Tam Mao) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
 #EXTINF:-1 tvg-logo="https://flagcdn.com/w160/th.png" group-title="Xôi chè TV",19:30 14/11 ⚽ Thái Lan vs Brunei (Nhà Đài) [FHD]
 https://livecdn321.cdnfastter.xyz/live/live_a7657aeb05/index.m3u8?token=JhV-r8e3ccnFy-WcOqY4LotVZyi-effj_AKbg9uCVjU&expires=1852800615
@@ -2879,60 +2732,24 @@ https://live1.quickscoreboardz.com/live/channel54.m3u8?wsSecret=9fc4460593924d5e
 https://live1.quickscoreboardz.com/live/channel74.m3u8?wsSecret=500c638632227454cb51e474d097c2a2&wsABSTime=1789641019
 #EXTINF:-1 tvg-logo="https://xoiche2.live/images/teams/manchester-united.png" group-title="Xôi chè TV",07:56 11/09 ⚽ Manchester Utd U19 vs Sabah Baku U19 (Nhà Đài) [FHD]
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 tvg-name="Ayutthaya PK vs Ratchaburi" tvg-logo="https://media.api-sports.io/football/teams/28681.png" group-title="Bông lau TV",[15:00 30/12] Ayutthaya PK vs Ratchaburi (Chuối Lửa) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Ayutthaya PK vs Ratchaburi" tvg-logo="https://media.api-sports.io/football/teams/28681.png" group-title="Bông lau TV",[15:00 30/12] Ayutthaya PK vs Ratchaburi (Chuối Lửa) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Ayutthaya PK vs Ratchaburi" tvg-logo="https://media.api-sports.io/football/teams/28681.png" group-title="Bông lau TV",[15:00 30/12] Ayutthaya PK vs Ratchaburi (Chuối Lửa) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png" group-title="Bông lau TV",[15:40 30/12] Brisbane Roar vs Perth Glory (Chuối Tây) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png" group-title="Bông lau TV",[15:40 30/12] Brisbane Roar vs Perth Glory (Chuối Tây) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png" group-title="Bông lau TV",[15:40 30/12] Brisbane Roar vs Perth Glory (Chuối Tây) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Chiangrai United vs Port FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131731_d975d9b1.png" group-title="Bông lau TV",[18:00 30/12] Chiangrai United vs Port FC (Chuối Nhỏ) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Chiangrai United vs Port FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131731_d975d9b1.png" group-title="Bông lau TV",[18:00 30/12] Chiangrai United vs Port FC (Chuối Nhỏ) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Chiangrai United vs Port FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131731_d975d9b1.png" group-title="Bông lau TV",[18:00 30/12] Chiangrai United vs Port FC (Chuối Nhỏ) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Buriram United vs Pathum United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="Bông lau TV",[18:00 30/12] Buriram United vs Pathum United (Chuối Lá) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Buriram United vs Pathum United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="Bông lau TV",[18:00 30/12] Buriram United vs Pathum United (Chuối Lá) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Buriram United vs Pathum United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="Bông lau TV",[18:00 30/12] Buriram United vs Pathum United (Chuối Lá) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Saqer vs Hajer" tvg-logo="https://media.api-sports.io/football/teams/27480.png" group-title="Bông lau TV",[19:20 30/12] Al Saqer vs Hajer (Chuối Kem) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Saqer vs Hajer" tvg-logo="https://media.api-sports.io/football/teams/27480.png" group-title="Bông lau TV",[19:20 30/12] Al Saqer vs Hajer (Chuối Kem) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Saqer vs Hajer" tvg-logo="https://media.api-sports.io/football/teams/27480.png" group-title="Bông lau TV",[19:20 30/12] Al Saqer vs Hajer (Chuối Kem) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Buqa'a vs Shabab Al Ordon" tvg-logo="https://media.api-sports.io/football/teams/4530.png" group-title="Bông lau TV",[20:00 30/12] Al Buqa'a vs Shabab Al Ordon (Chuối Chao) [HD1]
+#EXTINF:-1 tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Bông lau TV",[22:45 30/12] Al-Jazira vs Baniyas SC (Chuối Chao) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Buqa'a vs Shabab Al Ordon" tvg-logo="https://media.api-sports.io/football/teams/4530.png" group-title="Bông lau TV",[20:00 30/12] Al Buqa'a vs Shabab Al Ordon (Chuối Chao) [HD2]
+#EXTINF:-1 tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Bông lau TV",[22:45 30/12] Al-Jazira vs Baniyas SC (Chuối Chao) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Buqa'a vs Shabab Al Ordon" tvg-logo="https://media.api-sports.io/football/teams/4530.png" group-title="Bông lau TV",[20:00 30/12] Al Buqa'a vs Shabab Al Ordon (Chuối Chao) [FHD]
+#EXTINF:-1 tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Bông lau TV",[22:45 30/12] Al-Jazira vs Baniyas SC (Chuối Chao) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Bông lau TV",[23:00 30/12] Al Faisaly vs Al Salt (Chuối Lá) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Bông lau TV",[23:00 30/12] Al Faisaly vs Al Salt (Chuối Lá) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Bông lau TV",[23:00 30/12] Al Faisaly vs Al Salt (Chuối Lá) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Fulham vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png" group-title="Bông lau TV",[02:30 31/12] Fulham vs Arsenal (Chuối Chao) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -2978,42 +2795,6 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|R
 #EXTINF:-1 tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Bông lau TV",[03:15 31/12] Ipswich vs Chelsea (Chuối Lá) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="Bông lau TV",[20:30 30/12] Al Minaa Basra vs Al Shorta (Chuối Nhỏ) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="Bông lau TV",[20:30 30/12] Al Minaa Basra vs Al Shorta (Chuối Nhỏ) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="Bông lau TV",[20:30 30/12] Al Minaa Basra vs Al Shorta (Chuối Nhỏ) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Bông lau TV",[21:40 30/12] Al-Adalah vs Al Zulfi (Chuối Lửa) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Bông lau TV",[21:40 30/12] Al-Adalah vs Al Zulfi (Chuối Lửa) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Bông lau TV",[21:40 30/12] Al-Adalah vs Al Zulfi (Chuối Lửa) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Bông lau TV",[22:45 30/12] Al-Jazira vs Baniyas SC (Chuối Chao) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Bông lau TV",[22:45 30/12] Al-Jazira vs Baniyas SC (Chuối Chao) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Bông lau TV",[22:45 30/12] Al-Jazira vs Baniyas SC (Chuối Chao) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Bông lau TV",[23:00 30/12] Al Faisaly vs Al Salt (Chuối Lá) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Bông lau TV",[23:00 30/12] Al Faisaly vs Al Salt (Chuối Lá) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Bông lau TV",[23:00 30/12] Al Faisaly vs Al Salt (Chuối Lá) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Benfica B vs Sporting CP B" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Bông lau TV",[01:00 31/12] Benfica B vs Sporting CP B (Chuối Kem) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -3023,110 +2804,78 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|
 #EXTINF:-1 tvg-name="Benfica B vs Sporting CP B" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Bông lau TV",[01:00 31/12] Benfica B vs Sporting CP B (Chuối Kem) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small" group-title="Xôi Lạc ZTV" , 🟢 21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (TOM)
-https://live2.pro2cdnlive.com/live/channel4.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small" group-title="Xôi Lạc ZTV" , 🟢 21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (HD TOM)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798648541-0-0-d1555ffaf4222ed69242839b16ceb780
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3j29ql07/image/small" group-title="Xôi Lạc ZTV" , 🟢 22:15 30/12 ⚽ Al Seeb SC vs Al-Shabab SC (Seeb) (LOGAN)
-https://live1080.nyxelledgepipeline.com/live/channel23.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh3j29ql07/image/small" group-title="Xôi Lạc ZTV" , 🟢 22:15 30/12 ⚽ Al Seeb SC vs Al-Shabab SC (Seeb) (HD LOGAN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798648567-0-0-85d11a8fe189ad8a0f55b5c09c27bcc1
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzperyk0/image/small" group-title="Xôi Lạc ZTV" , 🟢 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (OLER)
-https://live1080.nyxelledgepipeline.com/live/channel28.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzperyk0/image/small" group-title="Xôi Lạc ZTV" , 🟢 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (HD OLER)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798648575-0-0-24d1c1fe99ab7bbbf3eeb5143cb489ca
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hl4lprz84/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Al-Faisaly Amman vs Al-Salt (RIO)
-https://live1080.nyxelledgepipeline.com/live/channel16.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hl4lprz84/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Al-Faisaly Amman vs Al-Salt (HD RIO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798648581-0-0-43aeefc65c3891215264bf231ae810dd
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zhjgknql07/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Wydad Temara vs Raja Casablanca (RAVEN)
-https://live1080.nyxelledgepipeline.com/live/channel21.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zhjgknql07/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Wydad Temara vs Raja Casablanca (HD RAVEN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798648587-0-0-3039fae57478a6ab07a005c79fbcd4ba
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkhk6o5qg8n/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Newroz SC vs Erbil SC (SILVA)
-https://live1080.nyxelledgepipeline.com/live/channel20.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkhk6o5qg8n/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Newroz SC vs Erbil SC (HD SILVA)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798648592-0-0-c2e51bbab41c720ecdc01f8e66a44b09
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgpjoryk0/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (BEE)
-https://live1080.nyxelledgepipeline.com/live/channel8.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgpjoryk0/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (HD BEE)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798648598-0-0-cd6f17857657e6141bacd2788676c351
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kdj2ry7t6vdr1zp/image/small" group-title="Xôi Lạc ZTV" , 🟢 22:30 30/12 🏀 Nữ Galatasaray vs Nữ Istanbul GSK (KOBE)
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kdj2ry7t6vdr1zp/image/small" group-title="Xôi Lạc ZTV" , 🟢 22:30 30/12 🏀 Nữ Galatasaray vs Nữ Istanbul GSK (HD KOBE)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798648603-0-0-20a577a0cbfce501c6f868d8401b4482
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/y0or5ofgwx8mwzv/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:30 30/12 🥎 Carlos Alcaraz Garfia vs Alexander Zverev (VIC)
-https://live1080.nyxelledgepipeline.com/live/channel32.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/y0or5ofgwx8mwzv/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:30 30/12 🥎 Carlos Alcaraz Garfia vs Alexander Zverev (HD VIC)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798648610-0-0-b261fc96584bb395775aeb94808d7455
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdh1e5r8k0/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:30 30/12 🏐 Stal Nysa vs Politechnika Lublin (TYSON)
-https://live1080.nyxelledgepipeline.com/live/channel33.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdh1e5r8k0/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:30 30/12 🏐 Stal Nysa vs Politechnika Lublin (HD TYSON)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798648615-0-0-b7c4ea79eab6de8a68fcaa9a358651fb
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Fulham vs Arsenal (ROY)
-https://live1080.nyxelledgepipeline.com/live/channel1.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Fulham vs Arsenal (HD ROY)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798648621-0-0-4d3414d06ce32e6ee08992bf8167c635
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Fulham vs Arsenal (HIRO)
-https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=b381e568e1f7bcb5231c41d61c1712dc&wsABSTime=1798691823
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Fulham vs Arsenal (HD HIRO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798648625-0-0-fab8a762ffe187a197317a952e6a637e
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Fulham vs Arsenal (FELIX)
-https://live1080.nyxelledgepipeline.com/live/channel24.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Fulham vs Arsenal (HD FELIX)
-https://live1.zelvarmediatransit.com/live/channel24.flv?wsSecret=8de581609cff613a2092c4f1ad00008d&wsABSTime=1798691830
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Manchester United vs Sunderland (NICK)
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=e01c55c4190d01a8bb9cab9fce6839f9&wsABSTime=1798691834
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Manchester United vs Sunderland (HD NICK)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798648637-0-0-b5041a693f817b0886f726610935a72a
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Manchester United vs Sunderland (RIO)
-https://live1080.nyxelledgepipeline.com/live/channel16.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Manchester United vs Sunderland (HD RIO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798648640-0-0-22db0c59fd15b7e956bb9357c1b7a198
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Manchester United vs Sunderland (ASTRA)
-https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=8cb5b7f3442878da6db147a44a7d4689&wsABSTime=1798691842
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small" group-title="Xôi Lạc ZTV" , 02:30 31/12 ⚽ Manchester United vs Sunderland (HD ASTRA)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798648643-0-0-14d661d2ad481e878cafa77055f5b0a4
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Ipswich Town vs Chelsea (MAX)
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=c83c0fe5c87376ba12cf9bcd47b16724&wsABSTime=1798691849
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Ipswich Town vs Chelsea (MAX)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798648650-0-0-4367c3f4687dd714db857f9d9b22d0ba
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Ipswich Town vs Chelsea (JOHAN)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (BRADY)
+https://live2.pro2cdnlive.com/live/channel15.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (HD BRADY)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798669238-0-0-d174ab1ce3a182dd39c6ac732bf8528e
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (TOM)
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=aceabfee326c7bfc9d8e91d618e5c0a2&wsABSTime=1798712458
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (HD TOM)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798669262-0-0-d53fb24c80c0df49260c5fa97259582f
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (FABIO)
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=104ad188121dd27dd10c763932f98835&wsABSTime=1798712467
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 🟢 03:15 31/12 ⚽ Aston Villa vs Liverpool (HD FABIO)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798669270-0-0-01d6cc0d42799e7a9b0194e6c8b13478
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh479xm0ve/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 28/12 ⚽ Duhok vs Al-Kahraba Club (NEMO)
+https://live1080.nyxelledgepipeline.com/live/channel17.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh479xm0ve/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 28/12 ⚽ Duhok vs Al-Kahraba Club (HD NEMO)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798669275-0-0-89e128a6b2f5fe8b3fb93c79af6763e4
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7nj6r1ge/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 28/12 ⚽ Al Karkh vs Zakho SC (JOHAN)
 https://live1080.nyxelledgepipeline.com/live/channel12.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Ipswich Town vs Chelsea (HD JOHAN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798648653-0-0-faea50b9b8e891ed078eff5656f11e84
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Ipswich Town vs Chelsea (RAVEN)
-https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=68999e41bddd1d187832016b3daa3848&wsABSTime=1798691856
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Ipswich Town vs Chelsea (HD RAVEN)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798648658-0-0-d99d1a64d2826be0317d31b53d47bf46
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Aston Villa vs Liverpool (BRADY)
-https://live1080.nyxelledgepipeline.com/live/channel15.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Aston Villa vs Liverpool (HD BRADY)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798648665-0-0-e168dbc9114014059f1ac16bd72948df
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Aston Villa vs Liverpool (TOM)
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=5afe0ec7606965e74e6ba58aec89ccb9&wsABSTime=1798691868
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Aston Villa vs Liverpool (HD TOM)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798648671-0-0-5812c467a25a03cd9a53216c07c81684
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Aston Villa vs Liverpool (FABIO)
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=7e6c55476832f89eba3b1b63cf9178a6&wsABSTime=1798691873
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small" group-title="Xôi Lạc ZTV" , 03:15 31/12 ⚽ Aston Villa vs Liverpool (HD FABIO)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798648676-0-0-0d78386c5f793f565e0f5178df817673
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/965mkyh7nj6r1ge/image/small" group-title="Xôi Lạc ZTV" , 🟢 23:00 28/12 ⚽ Al Karkh vs Zakho SC (HD JOHAN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798669281-0-0-4d13bfcb5bf358bad3f0b091a4eb36fb
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4y2omoep/image/small" group-title="Xôi Lạc ZTV" , 🟡 06:00 31/12 ⚽ Waterhouse FC vs Chapelton (POLO)
+https://live1080.nyxelledgepipeline.com/live/channel10.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4y2omoep/image/small" group-title="Xôi Lạc ZTV" , 🟡 06:00 31/12 ⚽ Waterhouse FC vs Chapelton (HD POLO)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798669285-0-0-181318b914ce10581c8216834d5d6bc0
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh692pm7vx/image/small" group-title="Xôi Lạc ZTV" , 09:00 31/12 ⚽ Cartagines Deportiva vs Deportivo Saprissa (OLER)
+https://live1080.nyxelledgepipeline.com/live/channel28.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh692pm7vx/image/small" group-title="Xôi Lạc ZTV" , 09:00 31/12 ⚽ Cartagines Deportiva vs Deportivo Saprissa (HD OLER)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798669290-0-0-8eb335b6ba567b4127a65904ac7e7dab
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhgn8zqwzv/image/small" group-title="Xôi Lạc ZTV" , 12:15 31/12 ⚽ Nữ Central Mariners vs Nữ Melbourne City (KEN)
+https://live2.pro2cdnlive.com/live/channel18.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhgn8zqwzv/image/small" group-title="Xôi Lạc ZTV" , 12:15 31/12 ⚽ Nữ Central Mariners vs Nữ Melbourne City (HD KEN)
+https://live2.pro2cdnlive.com/live/channel-18.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h7vvzq0j6/image/small" group-title="Xôi Lạc ZTV" , 15:00 31/12 ⚽ CLB Central Coast vs Melbourne City (ROY)
+https://live2.pro2cdnlive.com/live/channel1.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h7vvzq0j6/image/small" group-title="Xôi Lạc ZTV" , 15:00 31/12 ⚽ CLB Central Coast vs Melbourne City (HD ROY)
+https://live2.pro2cdnlive.com/live/channel-1.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hk5goqo9j/image/small" group-title="Xôi Lạc ZTV" , 15:45 31/12 ⚽ Negeri Sembilan Il vs Manjung City FC (ZANE)
+https://live2.pro2cdnlive.com/live/channel22.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hk5goqo9j/image/small" group-title="Xôi Lạc ZTV" , 15:45 31/12 ⚽ Negeri Sembilan Il vs Manjung City FC (HD ZANE)
+https://live2.pro2cdnlive.com/live/channel-22.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zh928ql07/image/small" group-title="Xôi Lạc ZTV" , 18:00 31/12 ⚽ FC Felgueiras vs Estrela Amadora (RIO)
+https://live2.pro2cdnlive.com/live/channel16.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zh928ql07/image/small" group-title="Xôi Lạc ZTV" , 18:00 31/12 ⚽ FC Felgueiras vs Estrela Amadora (HD RIO)
+https://live2.pro2cdnlive.com/live/channel-16.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/jednm9ktl5gryox/image/small" group-title="Xôi Lạc ZTV" , 07:00 31/12 🏀 Detroit Pistons vs New Orleans Pelicans (TOMMY)
-https://live2.pro2cdnlive.com/live/channel29.flv
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/jednm9ktl5gryox/image/small" group-title="Xôi Lạc ZTV" , 07:00 31/12 🏀 Detroit Pistons vs New Orleans Pelicans (HD TOMMY)
-https://live2.pro2cdnlive.com/live/channel-29.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798669303-0-0-21c61330fd06dc08711c43fc59b6d646
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9dn1m17tdl0moep/image/small" group-title="Xôi Lạc ZTV" , 07:30 31/12 🏀 Toronto Raptors vs Washington Wizards (LUCAS)
-https://live2.pro2cdnlive.com/live/channel31.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9dn1m17tdl0moep/image/small" group-title="Xôi Lạc ZTV" , 07:30 31/12 🏀 Toronto Raptors vs Washington Wizards (HD LUCAS)
-https://live2.pro2cdnlive.com/live/channel-31.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kjw2r02tdkkqz84/image/small" group-title="Xôi Lạc ZTV" , 08:00 31/12 🏀 Chicago Bulls vs Boston Celtics (KOBE)
-https://live2.pro2cdnlive.com/live/channel27.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kjw2r02tdkkqz84/image/small" group-title="Xôi Lạc ZTV" , 08:00 31/12 🏀 Chicago Bulls vs Boston Celtics (HD KOBE)
-https://live2.pro2cdnlive.com/live/channel-27.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/l7oqdwf08lyr510/image/small" group-title="Xôi Lạc ZTV" , 01:00 31/12 🥎 Lorenzo Musetti vs Novak Djokovic (LUCAS)
 https://live1080.nyxelledgepipeline.com/live/channel31.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/l7oqdwf08lyr510/image/small" group-title="Xôi Lạc ZTV" , 01:00 31/12 🥎 Lorenzo Musetti vs Novak Djokovic (HD LUCAS)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-31.flv?auth_key=3000001798648684-0-0-49f4cc3a3509c0194a537b28d0e08e73
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/9dn1m17tdl0moep/image/small" group-title="Xôi Lạc ZTV" , 07:30 31/12 🏀 Toronto Raptors vs Washington Wizards (HD LUCAS)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-31.flv?auth_key=3000001798669310-0-0-7f3d6acaf5e94cb7487f7335326169ce
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kjw2r02tdkkqz84/image/small" group-title="Xôi Lạc ZTV" , 08:00 31/12 🏀 Chicago Bulls vs Boston Celtics (KOBE)
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/kjw2r02tdkkqz84/image/small" group-title="Xôi Lạc ZTV" , 08:00 31/12 🏀 Chicago Bulls vs Boston Celtics (HD KOBE)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798669315-0-0-19ee1125350f78e5ed49c1caad03e208
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/j1l4rjztpnzm7vx/image/small" group-title="Xôi Lạc ZTV" , 09:00 31/12 🏀 Phoenix Suns vs Philadelphia 76ers (ALAN)
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/j1l4rjztpnzm7vx/image/small" group-title="Xôi Lạc ZTV" , 09:00 31/12 🏀 Phoenix Suns vs Philadelphia 76ers (HD ALAN)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798669321-0-0-c5a57d724fb60f02bedeaa211a38200a
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/j1l4rjztpgzm7vx/image/small" group-title="Xôi Lạc ZTV" , 10:00 31/12 🏀 Golden State Warriors vs Houston Rockets (TOMMY)
+https://live2.pro2cdnlive.com/live/channel29.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/j1l4rjztpgzm7vx/image/small" group-title="Xôi Lạc ZTV" , 10:00 31/12 🏀 Golden State Warriors vs Houston Rockets (HD TOMMY)
+https://live2.pro2cdnlive.com/live/channel-29.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/56ypq3ktjjomd7o/image/small" group-title="Xôi Lạc ZTV" , 13:30 31/12 🏀 lllawarra Hawks vs SEM Phoenix (KOBE)
+https://live2.pro2cdnlive.com/live/channel27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/56ypq3ktjjomd7o/image/small" group-title="Xôi Lạc ZTV" , 13:30 31/12 🏀 lllawarra Hawks vs SEM Phoenix (HD KOBE)
+https://live2.pro2cdnlive.com/live/channel-27.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/p4jwq25tje7q0ve/image/small" group-title="Xôi Lạc ZTV" , 15:30 31/12 🏀 Cairns Taipans vs New Zealand Breakers (TOMMY)
+https://live2.pro2cdnlive.com/live/channel29.flv
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/team/p4jwq25tje7q0ve/image/small" group-title="Xôi Lạc ZTV" , 15:30 31/12 🏀 Cairns Taipans vs New Zealand Breakers (HD TOMMY)
+https://live2.pro2cdnlive.com/live/channel-29.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/k82re9f2z7jmepz/image/small" group-title="Xôi Lạc ZTV" , 09:00 01/01 🥎 Dino Prizmic vs Aleksandr Shevchenko (VIC)
 https://live2.pro2cdnlive.com/live/channel32.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/k82re9f2z7jmepz/image/small" group-title="Xôi Lạc ZTV" , 09:00 01/01 🥎 Dino Prizmic vs Aleksandr Shevchenko (HD VIC)
@@ -3147,14 +2896,10 @@ https://live2.pro2cdnlive.com/live/channel-32.flv
 https://live2.pro2cdnlive.com/live/channel32.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/team/vjxm85fjzn5m6od/image/small" group-title="Xôi Lạc ZTV" , 14:40 02/01 🥎 Jiri Lehecka vs Stefanos Tsitsipas (HD VIC)
 https://live2.pro2cdnlive.com/live/channel-32.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/kn54qldhge9rvy9/image/small" group-title="Xôi Lạc ZTV" , 02:00 31/12 🏐 Perugia vs Mint Vero Volley Monza (TYSON)
-https://live1080.nyxelledgepipeline.com/live/channel33.flv
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/kn54qldhge9rvy9/image/small" group-title="Xôi Lạc ZTV" , 02:00 31/12 🏐 Perugia vs Mint Vero Volley Monza (HD TYSON)
-https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798648700-0-0-d38da05e9ccbba1c5cbf4d719def4207
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/4jwq23h4kl5pr0v/image/small" group-title="Xôi Lạc ZTV" , 08:00 31/12 🏐 Nữ Madison vs Nữ Austin (VIC)
-https://live2.pro2cdnlive.com/live/channel32.flv
+https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/4jwq23h4kl5pr0v/image/small" group-title="Xôi Lạc ZTV" , 08:00 31/12 🏐 Nữ Madison vs Nữ Austin (HD VIC)
-https://live2.pro2cdnlive.com/live/channel-32.flv
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798669339-0-0-8940852b2a6d3e5b08746638f1466f8b
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/8y39mpwhx9dqojx/image/small" group-title="Xôi Lạc ZTV" , 17:00 31/12 🏐 Nữ Hyundai Hillstate vs Nữ Expressway Co (VIC)
 https://live2.pro2cdnlive.com/live/channel32.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/8y39mpwhx9dqojx/image/small" group-title="Xôi Lạc ZTV" , 17:00 31/12 🏐 Nữ Hyundai Hillstate vs Nữ Expressway Co (HD VIC)
@@ -3163,51 +2908,19 @@ https://live2.pro2cdnlive.com/live/channel-32.flv
 https://live2.pro2cdnlive.com/live/channel33.flv
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/l965mkdhjzkr1ge/image/small" group-title="Xôi Lạc ZTV" , 17:00 31/12 🏐 Woori vs Hyundai Skywalkers (HD TYSON)
 https://live2.pro2cdnlive.com/live/channel-33.flv
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/bg-pathum-united.png" group-title="Giờ Vàng TV" , 🟢 15:00 30/12 ⚽ Avotthava PK vs Ratchaburi FC (Tèo) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798578253_hd/1798578253_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/fd1ef26f7174d02a5a30dbe9e69b45f9.png" group-title="Giờ Vàng TV" , 🟢 15:30 30/12 🏀 Brisbane Bullets vs Adelaide 36ers (Cầy) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798385745_hd/1798385745_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/brisbane-roar.png" group-title="Giờ Vàng TV" , 🟢 15:40 30/12 ⚽ Brisbane Roar FC vs Perth Glory FC (Trĩ) [hls]
-https://pzhgifbkllliv.vcdn.cloud/1798383998_hd/1798383998_hd@720p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png" group-title="Giờ Vàng TV" , 17:00 30/12 🏀 Ulsan Hyundai Mobis Phoebus vs Daegu KoGas Pegasus (blv-nem) [hls]
+#EXTINF:-1 tvg-logo="https://m.dongqiudi.com/_zb/img/vcg/VCG111688702116-m.jpg" group-title="Giờ Vàng TV" , 🟢 19:40 30/12 [formula1] Giải vô địch phi tiêu thế giới PDC 2027 vs Giải vô địch phi tiêu thế giới PDC 2027 (Nem) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798386218_hd/1798386218_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT64qiJhL1b9QhY0HdXO7lRuGl9wqi7Nq9E-Cy4wQczSg&s" group-title="Giờ Vàng TV" , 🟢 20:30 30/12 ⚽ Al Naft vs Al Zawara (Bee) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798619375_hd/1798619375_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GArR1dCa-CATmi5yJ.png" group-title="Giờ Vàng TV" , 🟢 21:40 30/12 ⚽ Al Adalah vs Al Zulfi (Fin) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798606394_hd/1798606394_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-jazirauae.png" group-title="Giờ Vàng TV" , 🟢 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas (Tỵ) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798385706_hd/1798385706_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OfjQEPjl-KjZlrI8i.png" group-title="Giờ Vàng TV" , 🟢 23:30 30/12 🥎 Carlos Alcaraz vs Alexander Zverev (Ben) [hls]
+https://pzhgifbkllliv.vcdn.cloud/1798642544_hd/1798642544_hd@720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/39e14cf9edd095fe5daed21f75b67bd3.png" group-title="Giờ Vàng TV" , 🟡 00:30 31/12 🏀 Efes Pilsen vs FC Barcelona (blv-leo) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png" group-title="Giờ Vàng TV" , 17:00 30/12 🏐 IBK Nữ vs Daejeon JKJ Nữ (blv-sup) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/buriram-united.png" group-title="Giờ Vàng TV" , 18:00 30/12 ⚽ Buriram United vs Bangkok Glass (blv-tri) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/chiangrai-united.png" group-title="Giờ Vàng TV" , 18:00 30/12 ⚽ Chiangrai United vs Port FC (blv-can) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/17bf3755eecad867cf5fcc08b83104af.png" group-title="Giờ Vàng TV" , 18:35 30/12 🏀 Zhejiang Lions vs Jilin Northeast Tigers (mickey) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png" group-title="Giờ Vàng TV" , 18:35 30/12 🏀 Guangzhou Loong Lions vs Beijing Shougang Ducks (blv-ngu) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png" group-title="Giờ Vàng TV" , 18:35 30/12 🏀 NanJing Monkey Kings vs Gold Lions (blvcu) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png" group-title="Giờ Vàng TV" , 18:35 30/12 🏀 QingDao Eagles vs Shanghai Jiushi Sharks (blv-leo) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1cb8d991c7b1dbf8f56adbb08619f919.png" group-title="Giờ Vàng TV" , 18:35 30/12 🏀 SiChuan Jingqiang Blue Whales vs Shandong Hi-Speed Kirin (blv-cay) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/2b1276c6b68b581bd3023f5f11bb6f44.png" group-title="Giờ Vàng TV" , 18:35 30/12 🏀 Shanxi Loongs Fenjiu vs Beijing Royal Fighters (blv-mason) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/ITViD7yB-raVCqHBr.png" group-title="Giờ Vàng TV" , 19:20 30/12 ⚽ Al Saqer vs Hajer (blv-ty) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://m.dongqiudi.com/_zb/img/vcg/VCG111688702116-m.jpg" group-title="Giờ Vàng TV" , 19:40 30/12 [formula1] Giải vô địch phi tiêu thế giới PDC 2027 vs Giải vô địch phi tiêu thế giới PDC 2027 (blv-nem) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-wahdauae.png" group-title="Giờ Vàng TV" , 19:55 30/12 ⚽ Al Wahda vs Hatta (blvhau) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/shabab-al-ahli.png" group-title="Giờ Vàng TV" , 19:55 30/12 ⚽ Shabab Al Ahli vs Ittihad Kalba (blv-sup) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT64qiJhL1b9QhY0HdXO7lRuGl9wqi7Nq9E-Cy4wQczSg&s" group-title="Giờ Vàng TV" , 20:30 30/12 ⚽ Al Naft vs Al Zawara (blv-beo) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/pGjNfA0jq3_1lc0Airq6mfxS-5D1i8xyOYVYw-D27U7wpt8SNujZ_BdODKX2ngAZoN0W_JlcY70=s900-c-k-c0x00ffffff-no-rj" group-title="Giờ Vàng TV" , 21:00 30/12 [formula1] Quads Kickstarter vs Quads Kickstarter (blv-ngu) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/GArR1dCa-CATmi5yJ.png" group-title="Giờ Vàng TV" , 21:40 30/12 ⚽ Al Adalah vs Al Zulfi (blvfin) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/al-jazirauae.png" group-title="Giờ Vàng TV" , 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas (blv-ty) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8t0XF0eM-K8APFB8k.png" group-title="Giờ Vàng TV" , 23:00 30/12 ⚽ Al Faisaly Amman vs Al Salt (blvhau) [hls]
-https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/39e14cf9edd095fe5daed21f75b67bd3.png" group-title="Giờ Vàng TV" , 00:30 31/12 🏀 Efes Pilsen vs FC Barcelona (blv-leo) [hls]
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/beye6ugl-dO8eBuOC.png" group-title="Giờ Vàng TV" , 01:00 31/12 🥎 Lorenzo Musetti vs Novak Djokovic (blv-ben) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTINF:-1 tvg-logo="https://www.winwinshop88.com/wp-content/uploads/2022/06/bang-phong-phi-tieu-nam-cham-chuyen-nghiep.jpg" group-title="Giờ Vàng TV" , 02:15 31/12 🥊🥋 Giải vô địch phi tiêu thế giới PDC 2027 vs Giải vô địch phi tiêu thế giới PDC 2027 (blv-nem) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
@@ -3225,26 +2938,32 @@ https://freem3u.xyz/static/no-signal/low.m3u8
 https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/aston-villa.png" group-title="Giờ Vàng TV" , 03:15 31/12 ⚽ Aston Villa vs Liverpool (sup-mason) [hls]
 https://freem3u.xyz/static/no-signal/low.m3u8
-#EXTINF:-1 tvg-id="e4afa79a91324c" tvg-name="23:00 30/12 Al Faisaly Amman vs Al Salt [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/8t0XF0eM-K8APFB8k.png" group-title="Ném Biên TV",23:00 30/12 Al Faisaly Amman vs Al Salt [BLV X MEN]
-https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
-#EXTINF:-1 tvg-id="875b4fe9b3cb7b" tvg-name="02:30 31/12 Manchester Utd vs Sunderland [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/nwSRlyWg-h2pPXz3k.png" group-title="Ném Biên TV",02:30 31/12 Manchester Utd vs Sunderland [BLV X MEN]
-https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
-#EXTINF:-1 tvg-id="a7f8a523a59e3f" tvg-name="02:30 31/12 Newcastle vs Nottingham [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/rgS2eBYg-2yb2tbAr.png" group-title="Ném Biên TV",02:30 31/12 Newcastle vs Nottingham [BLV IRON MAN]
-https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
-#EXTINF:-1 tvg-id="f0d88a261a230a" tvg-name="02:30 31/12 Fulham vs Arsenal [BLV Giàng A Rùa]" tvg-logo="https://static.flashscore.com/res/image/data/naaAVOzB-ImMEe0UF.png" group-title="Ném Biên TV",02:30 31/12 Fulham vs Arsenal [BLV Giàng A Rùa]
-https://play.saigon8386.live/live_6a72772f3740fd16/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494170" tvg-name="02:30 31/12 Manchester United vs Sunderland [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=5OlZjHW_b-kuZV1CNO9GUFVYcxp6SYpmvO7YL6DlrKPxYLIATWV-FRL5cJsQIEDwC5Bs5-MU9bGlUo8sZIMb2WkN8mXr-5uWIVz2OgkUZqqxZBskKF4ex2j2uhlq7NuHkrsy" group-title="Ném Biên TV",02:30 31/12 Manchester United vs Sunderland [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494170/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494171" tvg-name="02:30 31/12 Newcastle United vs Nottingham Forest [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=L_9dfsGGBINqU_LkdTmau6zTzhKxVgDHjYdFO5ZbTVOjs_Qne4OsNqOKOOrZn2--zu2AwLZ2dErXZhxGh_5oOU28ibXR_Ohn2oJ-OGu1DZ7SSvyBTgYLiFb9EjKTpEsejJyt" group-title="Ném Biên TV",02:30 31/12 Newcastle United vs Nottingham Forest [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494171/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494175" tvg-name="02:30 31/12 Crystal Palace vs Bournemouth [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=FVO-0dF2A_iM9f3MAzNWEnnzC1JIRQS0srjJ2G7bUFje7oLeBqkVVgE-cvgKu3fnJmNSTU8P_s_JHwfnrHl4VRduBlw-84GM0doMHLqyNht64UnQ26dysQVeJEj9OA7fg9zt" group-title="Ném Biên TV",02:30 31/12 Crystal Palace vs Bournemouth [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494175/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494179" tvg-name="02:30 31/12 Coventry City vs Brentford [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=86ynyeVisxSEXxtFGJnehhqyObVgYwFtGUqWnlWHloHh52tZMBMLwCWKTlnzGL7QPqXz4uac2ybZsN4ksWeI69YRwz2e7LmtklYO--qSiOqBEQcGZzhJkygFvRefivCFEoYj" group-title="Ném Biên TV",02:30 31/12 Coventry City vs Brentford [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494179/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png" group-title="Giờ Vàng TV" , 07:00 31/12 🏀 Detroit Pistons vs New Orleans Pelicans (blv-vit) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/4dlp19jl-UkrSKu1K.png" group-title="Giờ Vàng TV" , 07:00 31/12 🎮 Buffalo Sabres vs Florida Panthers (blvfin) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png" group-title="Giờ Vàng TV" , 07:30 31/12 🏀 Toronto Raptors vs Washington Wizards (blv-nem) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/Kbgp33jl-pjpNCLCR.png" group-title="Giờ Vàng TV" , 07:30 31/12 🏉 Utah Utes vs Miami Hurricanes (riko) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c73eca8b9cc18ff386bf6ff4c1236b9e.png" group-title="Giờ Vàng TV" , 08:00 31/12 🏀 Chicago Bulls vs Boston Celtics (blv-leo) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png" group-title="Giờ Vàng TV" , 09:00 31/12 🏀 Utah Jazz vs New York Knicks (blv-cay) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png" group-title="Giờ Vàng TV" , 09:00 31/12 🏀 Phoenix Suns vs Philadelphia 76ers (blv-ben) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/27xHQnjl-MwlAwpun.png" group-title="Giờ Vàng TV" , 09:30 31/12 🎮 Seattle Kraken vs Vancouver Canucks (blvfin) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c7341a14964f12885ea2ae80b76cebe8.png" group-title="Giờ Vàng TV" , 10:00 31/12 🏀 Golden State Warriors vs Houston Rockets (blv-vit) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/YNzyDZjl-xC30mm91.png" group-title="Giờ Vàng TV" , 10:00 31/12 🎮 Toronto Maple Leafs vs Los Angeles Kings (blv-ngu) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjGu6BJrCWpvfPcotv8TSaLl4-Z6Dp5faYgtAMBQdp4w&s=10" group-title="Giờ Vàng TV" , 11:00 31/12 🥊🥋 Super RIZIN.6 vs Super RIZIN.6 (blvcu) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDZiqd1qx2J_m4qq4WC2V-nA4zpH2_vNlSrEWfR9tQtDOqsw0dYKkmbNuU&s=10" group-title="Giờ Vàng TV" , 11:00 31/12 🥊🥋 Super RIZIN.6 vs Super RIZIN.6 (blvcu) [hls]
+https://freem3u.xyz/static/no-signal/low.m3u8
 #EXTINF:-1 tvg-id="640823cf6d1bcf" tvg-name="03:15 31/12 Aston Villa vs Liverpool [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/QsnteKXg-jwz95gs0.png" group-title="Ném Biên TV",03:15 31/12 Aston Villa vs Liverpool [BLV BLACK PANTHER ]
 https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494176" tvg-name="03:15 31/12 Ipswich Town vs Chelsea [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=cIW22QiOJd6RbiecGu3snrNZ6jEzJGorDpWZsyhxc2G3TvnakW37YsWsmTwAMhgx45p4XBh9NQjHVjIwaxKZU9y-78B1J4mCnbYAFF7l3oO624CUOJpTakhq0-5D9KUMmWAv" group-title="Ném Biên TV",03:15 31/12 Ipswich Town vs Chelsea [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494176/index.m3u8
 #EXTINF:-1 tvg-id="7e545acc326fb4" tvg-name="15:00 31/12 Central Coast Mariners vs Melbourne City [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/fiS2QlWg-WloyQSJM.png" group-title="Ném Biên TV",15:00 31/12 Central Coast Mariners vs Melbourne City [BLV Wanda]
 https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
 #EXTINF:-1 tvg-id="1796ade603962a" tvg-name="18:00 31/12 Felgueiras vs Estrela [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/xGblpBh5-vk3KAD9k.png" group-title="Ném Biên TV",18:00 31/12 Felgueiras vs Estrela [BLV Wanda]
@@ -3255,148 +2974,152 @@ https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
 https://nembientv.com/live/a1bc34cf34877b/index.m3u8
 #EXTINF:-1 tvg-id="a16d742260db6c" tvg-name="22:10 31/12 Al Kholood vs Al Hazem [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/vT3vzkzB-4hpwfka3.png" group-title="Ném Biên TV",22:10 31/12 Al Kholood vs Al Hazem [BLV BLACK PANTHER ]
 https://nembientv.com/live/a16d742260db6c/index.m3u8
-#EXTINF:-1 tvg-id="12a9865de8ba17" tvg-name="23:30 30/12 Stal Nysa vs Lublin [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/Yo1QfBAr-nRbQGeqg.png" group-title="Ném Biên TV",23:30 30/12 Stal Nysa vs Lublin [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
-#EXTINF:-1 tvg-id="e1717c7c8c4139" tvg-name="02:00 31/12 Perugia vs Monza [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/rJmXQuwS-AypQcuRK.png" group-title="Ném Biên TV",02:00 31/12 Perugia vs Monza [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+#EXTINF:-1 tvg-id="d7b39c09016392" tvg-name="00:00 01/01 Al Ittihad vs Al Taawon [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/UmlxT0ZA-xdB0SprH.png" group-title="Ném Biên TV",00:00 01/01 Al Ittihad vs Al Taawon [BLV X MEN]
+https://nembientv.com/live/d7b39c09016392/index.m3u8
+#EXTINF:-1 tvg-id="97a77ad8fb7f36" tvg-name="11:45 01/01 Kashima Antlers vs Gamba Osaka [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/KzRTl7Ea-4SARfF5k.png" group-title="Ném Biên TV",11:45 01/01 Kashima Antlers vs Gamba Osaka [BLV BLACK PANTHER ]
+https://nembientv.com/live/97a77ad8fb7f36/index.m3u8
+#EXTINF:-1 tvg-id="98e399ba0a721a" tvg-name="19:30 01/01 Millwall vs Wolverhampton [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/C8aMqcXg-prpZfVqU.png" group-title="Ném Biên TV",19:30 01/01 Millwall vs Wolverhampton [BLV IRON MAN]
+https://nembientv.com/live/98e399ba0a721a/index.m3u8
+#EXTINF:-1 tvg-id="ca8afa2cda1c97" tvg-name="21:00 01/01 Neom SC vs Al Ahli SC [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/WfvCASyS-hjWUhSZq.png" group-title="Ném Biên TV",21:00 01/01 Neom SC vs Al Ahli SC [BLV Wanda]
+https://nembientv.com/live/ca8afa2cda1c97/index.m3u8
+#EXTINF:-1 tvg-id="4b752eb9d8bdde" tvg-name="22:00 01/01 Southampton vs Cardiff [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/fmA9gnyB-raLYxovi.png" group-title="Ném Biên TV",22:00 01/01 Southampton vs Cardiff [BLV IRON MAN]
+https://nembientv.com/live/4b752eb9d8bdde/index.m3u8
+#EXTINF:-1 tvg-id="f94ed3ece45a7a" tvg-name="22:00 01/01 Bristol City vs West Ham [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/MkAAqpGG-OdaWmcNh.png" group-title="Ném Biên TV",22:00 01/01 Bristol City vs West Ham [BLV BLACK PANTHER ]
+https://nembientv.com/live/f94ed3ece45a7a/index.m3u8
+#EXTINF:-1 tvg-id="63625d2a0078bd" tvg-name="23:30 01/01 Al Nassr vs Al Hilal [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/GfvgLjwS-dr3R7wGl.png" group-title="Ném Biên TV",23:30 01/01 Al Nassr vs Al Hilal [BLV X MEN]
+https://nembientv.com/live/63625d2a0078bd/index.m3u8
 #EXTINF:-1 tvg-id="717fadf0498671" tvg-name="06:00 31/12 Minnesota W vs Salt Lake W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/pnnq5Nh5-GAIMcwYc.png" group-title="Ném Biên TV",06:00 31/12 Minnesota W vs Salt Lake W [BLV The Hulk]
 https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
 #EXTINF:-1 tvg-id="aad82606b91f5e" tvg-name="17:00 31/12 Hyundai E&C Hillstate W vs Expressway Co W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png" group-title="Ném Biên TV",17:00 31/12 Hyundai E&C Hillstate W vs Expressway Co W [BLV The Hulk]
 https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
+#EXTINF:-1 tvg-id="c27ac7ce42f4d0" tvg-name="12:00 01/01 KAL Jumbos vs Samsung Blue Fangs [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/xY6qEOyS-t0SNv417.png" group-title="Ném Biên TV",12:00 01/01 KAL Jumbos vs Samsung Blue Fangs [BLV Wanda]
+https://nembientv.com/live/c27ac7ce42f4d0/index.m3u8
+#EXTINF:-1 tvg-id="66e93235ea6b66" tvg-name="14:00 01/01 GS Caltex W vs SOOP SOOPers W [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png" group-title="Ném Biên TV",14:00 01/01 GS Caltex W vs SOOP SOOPers W [BLV X MEN]
+https://nembientv.com/live/66e93235ea6b66/index.m3u8
+#EXTINF:-1 tvg-id="6801db9c987f8f" tvg-name="23:30 01/01 Bielsko-Biala Nữ vs Opole Nữ [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/QcaFeWVg-QRdf5XfI.png" group-title="Ném Biên TV",23:30 01/01 Bielsko-Biala Nữ vs Opole Nữ [BLV Wanda]
+https://nembientv.com/live/6801db9c987f8f/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602126" tvg-name="07:30 31/12 Toronto Raptors vs Washington Wizards [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=Y75ogq-J7CD73dgubVL9HxX-BImUCbst0MVUb7t9oClaDOOdlL29VOGInGouwaco-FdTim5prIR_D_lqEhvOlEP-RJegNlIuCKbccnaYnm3iz9nrcIqZseNSpZ61bHm9p8eD" group-title="Ném Biên TV",07:30 31/12 Toronto Raptors vs Washington Wizards [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602126/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602127" tvg-name="08:00 31/12 Chicago Bulls vs Boston Celtics [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=i2cZ8cxD_2-SoaCHRmVOcRwz6LNXawBPf18dQdpnJmubTH1n1nJXvK3HOvuM_doyOD0DpKcMvurqqH-z5TUaxi4fZClcl2RMDqWG1X6EEzFXbG9M6tb1-tGHgHqS3tXv24tx" group-title="Ném Biên TV",08:00 31/12 Chicago Bulls vs Boston Celtics [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602127/index.m3u8
 #PLAYLIST:Người Thọ TV - Bóng Đá & Bóng Chuyền
-#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="Người Thỏ TV",🔴 20:30 30/12 ⚽ [1-1] Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="Người Thỏ TV",🔴 20:30 30/12 ⚽ [1-1] Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="Người Thỏ TV",🔴 20:30 30/12 ⚽ [1-1] Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1628092" tvg-name="Naft vs Al Zawra'a" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="Người Thỏ TV",🔴 20:30 30/12 ⚽ [1-1] Naft vs Al Zawra'a (BLV Chuối Nhỏ HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1628092" tvg-name="Naft vs Al Zawra'a" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="Người Thỏ TV",🔴 20:30 30/12 ⚽ [1-1] Naft vs Al Zawra'a (BLV Chuối Nhỏ HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1628092" tvg-name="Naft vs Al Zawra'a" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="Người Thỏ TV",🔴 20:30 30/12 ⚽ [1-1] Naft vs Al Zawra'a (BLV Chuối Nhỏ FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Người Thỏ TV",🔴 21:40 30/12 ⚽ [0-0] Al-Adalah vs Al Zulfi (BLV Chuối Lửa HD1)
+#EXTINF:-1 tvg-id="1557537" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Người Thỏ TV",🔴 03:15 31/12 ⚽ 🔥 [2-1] Aston Villa vs Liverpool (BLV Chuối Lửa HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Người Thỏ TV",🔴 21:40 30/12 ⚽ [0-0] Al-Adalah vs Al Zulfi (BLV Chuối Lửa HD2)
+#EXTINF:-1 tvg-id="1557537" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Người Thỏ TV",🔴 03:15 31/12 ⚽ 🔥 [2-1] Aston Villa vs Liverpool (BLV Chuối Lửa HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="Người Thỏ TV",🔴 21:40 30/12 ⚽ [0-0] Al-Adalah vs Al Zulfi (BLV Chuối Lửa FHD)
+#EXTINF:-1 tvg-id="1557537" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Người Thỏ TV",🔴 03:15 31/12 ⚽ 🔥 [2-1] Aston Villa vs Liverpool (BLV Chuối Lửa FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Người Thỏ TV",🔴 22:45 30/12 ⚽ [0-0] Al-Jazira vs Baniyas SC (BLV Chuối Chao HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Người Thỏ TV",🔴 22:45 30/12 ⚽ [0-0] Al-Jazira vs Baniyas SC (BLV Chuối Chao HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="Người Thỏ TV",🔴 22:45 30/12 ⚽ [0-0] Al-Jazira vs Baniyas SC (BLV Chuối Chao FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1649650" tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Người Thỏ TV",23:00 30/12 ⚽ Al Faisaly vs Al Salt (BLV Chuối Lá HD1)
+#EXTINF:-1 tvg-id="1557543" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Người Thỏ TV",🔴 03:15 31/12 ⚽ 🔥 [0-2] Ipswich vs Chelsea (BLV Chuối Lá HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1649650" tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Người Thỏ TV",23:00 30/12 ⚽ Al Faisaly vs Al Salt (BLV Chuối Lá HD2)
+#EXTINF:-1 tvg-id="1557543" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Người Thỏ TV",🔴 03:15 31/12 ⚽ 🔥 [0-2] Ipswich vs Chelsea (BLV Chuối Lá HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1649650" tvg-name="Al Faisaly vs Al Salt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130551_8069e1f6.png" group-title="Người Thỏ TV",23:00 30/12 ⚽ Al Faisaly vs Al Salt (BLV Chuối Lá FHD)
+#EXTINF:-1 tvg-id="1557543" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Người Thỏ TV",🔴 03:15 31/12 ⚽ 🔥 [0-2] Ipswich vs Chelsea (BLV Chuối Lá FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1576576" tvg-name="Benfica B vs Sporting CP B" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Người Thỏ TV",01:00 31/12 ⚽ Benfica B vs Sporting CP B (BLV Chuối Kem HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1576576" tvg-name="Benfica B vs Sporting CP B" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Người Thỏ TV",01:00 31/12 ⚽ Benfica B vs Sporting CP B (BLV Chuối Kem HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1576576" tvg-name="Benfica B vs Sporting CP B" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png" group-title="Người Thỏ TV",01:00 31/12 ⚽ Benfica B vs Sporting CP B (BLV Chuối Kem FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557541" tvg-name="Fulham vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Fulham vs Arsenal (BLV Chuối Chao HD1)
+#EXTINF:-1 tvg-id="1632147" tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="Người Thỏ TV",12:50 31/12 ⚽ Central Coast Mariners W vs Melbourne City W (BLV Chuối Chao HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1557541" tvg-name="Fulham vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Fulham vs Arsenal (BLV Chuối Chao HD2)
+#EXTINF:-1 tvg-id="1632147" tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="Người Thỏ TV",12:50 31/12 ⚽ Central Coast Mariners W vs Melbourne City W (BLV Chuối Chao HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557541" tvg-name="Fulham vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Fulham vs Arsenal (BLV Chuối Chao FHD)
+#EXTINF:-1 tvg-id="1632147" tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="Người Thỏ TV",12:50 31/12 ⚽ Central Coast Mariners W vs Melbourne City W (BLV Chuối Chao FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557544" tvg-name="Manchester United vs Sunderland" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Manchester United vs Sunderland (BLV Chuối Nhỏ HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557544" tvg-name="Manchester United vs Sunderland" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Manchester United vs Sunderland (BLV Chuối Nhỏ HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557544" tvg-name="Manchester United vs Sunderland" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Manchester United vs Sunderland (BLV Chuối Nhỏ FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557545" tvg-name="Newcastle vs Nottingham Forest" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Newcastle vs Nottingham Forest (BLV Chuối Tây HD1)
+#EXTINF:-1 tvg-id="1593732" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="Người Thỏ TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (BLV Chuối Tây HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1557545" tvg-name="Newcastle vs Nottingham Forest" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Newcastle vs Nottingham Forest (BLV Chuối Tây HD2)
+#EXTINF:-1 tvg-id="1593732" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="Người Thỏ TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (BLV Chuối Tây HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557545" tvg-name="Newcastle vs Nottingham Forest" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="Người Thỏ TV",02:30 31/12 ⚽ 🔥 Newcastle vs Nottingham Forest (BLV Chuối Tây FHD)
+#EXTINF:-1 tvg-id="1593732" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="Người Thỏ TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (BLV Chuối Tây FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557537" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Người Thỏ TV",03:15 31/12 ⚽ 🔥 Aston Villa vs Liverpool (BLV Chuối Lửa HD1)
+#EXTINF:-1 tvg-id="991039" tvg-name="Al Karkh vs Zakho" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142827_59e374b9.png" group-title="Người Thỏ TV",18:15 31/12 ⚽ Al Karkh vs Zakho (BLV Chuối Kem HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1557537" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Người Thỏ TV",03:15 31/12 ⚽ 🔥 Aston Villa vs Liverpool (BLV Chuối Lửa HD2)
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
+#EXTINF:-1 tvg-id="991039" tvg-name="Al Karkh vs Zakho" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142827_59e374b9.png" group-title="Người Thỏ TV",18:15 31/12 ⚽ Al Karkh vs Zakho (BLV Chuối Kem HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1557537" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="Người Thỏ TV",03:15 31/12 ⚽ 🔥 Aston Villa vs Liverpool (BLV Chuối Lửa FHD)
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
+#EXTINF:-1 tvg-id="991039" tvg-name="Al Karkh vs Zakho" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142827_59e374b9.png" group-title="Người Thỏ TV",18:15 31/12 ⚽ Al Karkh vs Zakho (BLV Chuối Kem FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557543" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Người Thỏ TV",03:15 31/12 ⚽ 🔥 Ipswich vs Chelsea (BLV Chuối Lá HD1)
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
+#EXTINF:-1 tvg-id="1649992" tvg-name="Pyramids FC vs National Bank of Egypt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="Người Thỏ TV",20:00 31/12 ⚽ Pyramids FC vs National Bank of Egypt (BLV Chuối Nhỏ HD1)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-id="1649992" tvg-name="Pyramids FC vs National Bank of Egypt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="Người Thỏ TV",20:00 31/12 ⚽ Pyramids FC vs National Bank of Egypt (BLV Chuối Nhỏ HD2)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-id="1649992" tvg-name="Pyramids FC vs National Bank of Egypt" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="Người Thỏ TV",20:00 31/12 ⚽ Pyramids FC vs National Bank of Egypt (BLV Chuối Nhỏ FHD)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
+#EXTINF:-1 tvg-id="1603118" tvg-name="Al-Ettifaq vs Al-Fayha" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134002_0bf3cede.png" group-title="Người Thỏ TV",20:10 31/12 ⚽ Al-Ettifaq vs Al-Fayha (BLV Chuối Lá HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1557543" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Người Thỏ TV",03:15 31/12 ⚽ 🔥 Ipswich vs Chelsea (BLV Chuối Lá HD2)
+#EXTINF:-1 tvg-id="1603118" tvg-name="Al-Ettifaq vs Al-Fayha" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134002_0bf3cede.png" group-title="Người Thỏ TV",20:10 31/12 ⚽ Al-Ettifaq vs Al-Fayha (BLV Chuối Lá HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557543" tvg-name="Ipswich vs Chelsea" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png" group-title="Người Thỏ TV",03:15 31/12 ⚽ 🔥 Ipswich vs Chelsea (BLV Chuối Lá FHD)
+#EXTINF:-1 tvg-id="1603118" tvg-name="Al-Ettifaq vs Al-Fayha" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134002_0bf3cede.png" group-title="Người Thỏ TV",20:10 31/12 ⚽ Al-Ettifaq vs Al-Fayha (BLV Chuối Lá FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
+#EXTINF:-1 tvg-id="1603121" tvg-name="Al Kholood vs Al-Hazm" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134007_c7a4bc71.png" group-title="Người Thỏ TV",22:10 31/12 ⚽ Al Kholood vs Al-Hazm (BLV Chuối Kem HD1)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
+#EXTINF:-1 tvg-id="1603121" tvg-name="Al Kholood vs Al-Hazm" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134007_c7a4bc71.png" group-title="Người Thỏ TV",22:10 31/12 ⚽ Al Kholood vs Al-Hazm (BLV Chuối Kem HD2)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
+#EXTINF:-1 tvg-id="1603121" tvg-name="Al Kholood vs Al-Hazm" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134007_c7a4bc71.png" group-title="Người Thỏ TV",22:10 31/12 ⚽ Al Kholood vs Al-Hazm (BLV Chuối Kem FHD)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
+#EXTINF:-1 tvg-id="991447" tvg-name="Naft Missan vs Karbala" tvg-logo="https://media.chuoichientv.net/media/20261230_095245_6f3a518c.png" group-title="Người Thỏ TV",23:00 31/12 ⚽ Naft Missan vs Karbala (BLV Chuối Chao HD1)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
+#EXTINF:-1 tvg-id="991447" tvg-name="Naft Missan vs Karbala" tvg-logo="https://media.chuoichientv.net/media/20261230_095245_6f3a518c.png" group-title="Người Thỏ TV",23:00 31/12 ⚽ Naft Missan vs Karbala (BLV Chuối Chao HD2)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
+#EXTINF:-1 tvg-id="991447" tvg-name="Naft Missan vs Karbala" tvg-logo="https://media.chuoichientv.net/media/20261230_095245_6f3a518c.png" group-title="Người Thỏ TV",23:00 31/12 ⚽ Naft Missan vs Karbala (BLV Chuối Chao FHD)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
+#EXTINF:-1 tvg-id="1603120" tvg-name="Al-Ittihad FC vs Al Taawon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" group-title="Người Thỏ TV",00:00 01/01 ⚽ Al-Ittihad FC vs Al Taawon (BLV Chuối Nhỏ HD1)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-id="1603120" tvg-name="Al-Ittihad FC vs Al Taawon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" group-title="Người Thỏ TV",00:00 01/01 ⚽ Al-Ittihad FC vs Al Taawon (BLV Chuối Nhỏ HD2)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-id="1603120" tvg-name="Al-Ittihad FC vs Al Taawon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" group-title="Người Thỏ TV",00:00 01/01 ⚽ Al-Ittihad FC vs Al Taawon (BLV Chuối Nhỏ FHD)
+#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
